@@ -1,251 +1,290 @@
-# SCNU Academic Assistant (ScnuJwxt)
+<div align="center">
 
-<p align="center"><a href="README.md">中文</a> | English</p>
+<a href="https://algozzi.github.io/ScnuJwxt-APK/en.html">
+  <img src="docs/assets/app-icon-rounded.png" alt="SCNU Academic Assistant App Icon" width="108" height="108">
+</a>
 
-<p align="center">
-<a href="https://developer.android.com/"><img src="https://img.shields.io/badge/Android-7.0%2B-brightgreen" alt="Android"></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/License-Private-lightgrey" alt="License"></a>
+<h1>SCNU Academic Assistant · ScnuJwxt</h1>
+
+<p><strong>SCNU academics &amp; Liru Cloud, thoughtfully crafted for mobile</strong></p>
+
+<p>
+  <a href="README.md">简体中文</a> &nbsp;·&nbsp; <strong>English</strong>
 </p>
 
-<p align="center">
-<a href="https://algozzi.github.io/ScnuJwxt-APK/en.html"><strong>Visit the Website · Features &amp; Screenshots</strong></a>
+<p>
+  <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">
+    <img src="https://img.shields.io/badge/Version-v3.2-2563EB?style=flat-square" alt="Version v3.2">
+  </a>
+  <img src="https://img.shields.io/badge/Android-7.0%2B-0EA5E9?style=flat-square" alt="Android 7.0+">
+  <img src="https://img.shields.io/badge/SCNU-Unofficial-64748B?style=flat-square" alt="SCNU Unofficial">
+  <img src="https://img.shields.io/badge/Distribution-APK%20Only-475569?style=flat-square" alt="APK Only">
 </p>
 
-**SCNU Academic Assistant** is an **unofficial** Android app designed for **current students of South China Normal University (SCNU)**. It aims to centralize access to class schedules, grades, exam arrangements, notifications, course selection information, and more into a mobile-friendly interface, with capabilities for data export, file download, and message viewing.
+<p>
+  <a href="https://algozzi.github.io/ScnuJwxt-APK/en.html">
+    <img src="https://img.shields.io/badge/Visit%20Website-Features%20%26%20Screenshots-2563EB?style=for-the-badge" alt="Visit Website">
+  </a>
+  &nbsp;
+  <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">
+    <img src="https://img.shields.io/badge/GitHub%20Releases-Download%20v3.2%20APK-0F172A?style=for-the-badge" alt="Download APK">
+  </a>
+</p>
 
-> This app is intended for everyday academic use at SCNU. Please follow university rules when using it.
+<p>
+  <sub>
+    <a href="#preview">Preview</a> &nbsp;·&nbsp;
+    <a href="#highlights">Highlights</a> &nbsp;·&nbsp;
+    <a href="#features">Features</a> &nbsp;·&nbsp;
+    <a href="#navigation-map">Navigation</a> &nbsp;·&nbsp;
+    <a href="#getting-started">Getting Started</a> &nbsp;·&nbsp;
+    <a href="#privacy--disclaimer">Privacy &amp; Disclaimer</a>
+  </sub>
+</p>
+
+</div>
 
 ---
 
-## Project Overview
+**SCNU Academic Assistant** is an **unofficial** Android companion app built for **current students of South China Normal University (SCNU)**. It brings class schedules, grades, exams, course selection, academic progress, electronic certificates, and the **Liru Cloud (Moodle) task list** together in a clean, fast mobile experience.
 
-Check your schedule, grades, exams, and courses from your phone. The current GitHub repository is only for publishing **APK installation packages**; source code is not publicly available. Main features include:
+> [!NOTE]
+> This repository distributes official **APK releases only**; source code is not publicly available. Simply head to [Releases](https://github.com/AlgoZZi/ScnuJwxt-APK/releases) to download and install.
 
-- Student class schedule query and weekly view browsing
-- Grade inquiry, detailed grade viewing, and export
-- Exam schedule query and export
-- Notification, file, and message viewing
-- Course selection query and submission
-- Electronic certificate application and download
-- Personal information display, account management, and login status maintenance
-- Student evaluation functionality
-- Filtered course results query
-- Academic progress query (curriculum plan and credit progress)
-- AI chat and conversation history
+---
+
+## Preview
+
+<div align="center">
+  <a href="https://algozzi.github.io/ScnuJwxt-APK/en.html">
+    <img src="docs/assets/overview.webp" alt="Schedule, Custom Color Palettes, and Profile" width="100%">
+  </a>
+</div>
+
+<details>
+<summary><strong>Show more screenshots</strong> (Grades &amp; Certificates · Curriculum &amp; Enrollment · Notices, Calendar &amp; AI)</summary>
+
+<br>
+
+<div align="center">
+  <img src="docs/assets/grades-exams.webp" alt="Grades, Electronic Certificates, and Exams" width="100%">
+  <sub>Grades · Score Breakdown · Electronic Certificates · Exam Schedules &amp; Countdowns</sub>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="docs/assets/academic.webp" alt="Academic Progress, Curriculum Plan, and Course Selection" width="100%">
+  <sub>Academic Overview · Curriculum Plan · Course Selection · Enrolled Courses</sub>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="docs/assets/campus.webp" alt="Notices, Files, Messages, Calendar, and AI Assistant" width="100%">
+  <sub>Notices · Files · Inbox Messages · Academic Calendar · Streaming AI Assistant</sub>
+</div>
+
+</details>
+
+---
+
+## Highlights
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>📅 Weekly Schedule &amp; Calendar</strong><br>
+      Opens straight to the current week with smooth horizontal swiping. Customize color palettes, semester start dates, and campus bell schedules, or export your timetable as a PDF.
+    </td>
+    <td width="50%" valign="top">
+      <strong>📊 Grades &amp; Certificates</strong><br>
+      Review current, past, and second-type course grades with detailed weightings. Apply for, preview, and download official electronic transcripts and certificates in PDF format.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>📝 Liru Cloud Task List</strong> <code>v3.2 NEW</code><br>
+      Track assignments, quizzes, forums, and workshops across Active, All, and Overdue filters. Instant local cache with progressive background syncing.
+    </td>
+    <td width="50%" valign="top">
+      <strong>🎯 Enrollment &amp; Filtered Results</strong><br>
+      Browse available seats and course details during selection windows, manage enrollments with optional double-confirmation, and inspect filtered-out courses afterward.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🎓 Academic Progress &amp; Evaluation</strong><br>
+      Track GPA, earned credits, and full curriculum requirements. Complete teaching evaluations item by item or apply Strongly Agree in one tap, with draft saving and history viewing.
+    </td>
+    <td width="50%" valign="top">
+      <strong>✨ Streaming AI &amp; Dual Themes</strong><br>
+      Multi-session AI chat with live streaming, stop/regenerate controls, and native rendering for tables, code, and LaTeX math. Switch freely between Sky Blue &amp; White and Solarized Light.
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Features
 
-### 1. Class Schedule
+<details open>
+<summary><strong>📚 Daily Study: Schedule · Exams · Liru Cloud Task List</strong></summary>
 
-- View courses by week, jump to the current week, and swipe between weeks
-- Tap a course to see the instructor, room, class time, campus, credits, and more
-- Adjust the semester start date, number of weeks, and class times
-- Choose different course card colors
-- Export your schedule as a PDF and view the academic calendar
+<br>
 
-### 2. Grades
+**1. Class Schedule**
+- Weekly timetable that jumps straight to the current week and supports swipe navigation
+- Tap any course to inspect instructor, classroom, periods, campus, credits, and more
+- Customize semester start date, total weeks, class period times, and card color palettes
+- Export your schedule to PDF and browse the official academic calendar
 
-- Check grades for the current and previous semesters
-- View coursework, final exam, and overall scores, including their weightings
-- Check second-type course grades and course information
-- Export a grade spreadsheet
+**2. Exam Arrangements**
+- View exam schedules for current and previous semesters with dates, venues, and seat numbers
+- Built-in countdowns and spreadsheet export for exam lists
 
-### 3. Electronic Certificates
+**3. Liru Cloud (Moodle) Task List**
+- Accessible from the second group of the Schedule menu, covering assignments, quizzes, forums, workshops, and more
+- Filter by Active, All, or Overdue with clear distinctions between open time, close time, and due time
+- Tap any task to read and copy its full description, with an explicit notice when none is provided
+- Authenticates separately using credentials saved in Profile; runs only when the task page needs a refresh and never slows down academic-system sign-in
+- Displays locally cached tasks first and auto-refreshes when uncached or older than 10 minutes; retains existing cache if a refresh fails
+- Read-only by design: submitting assignments, taking quizzes, marking tasks complete, and opening external browser links are not supported
 
-- Apply for electronic transcripts and other certificates
-- Choose the time range, language, and other options
-- Preview and download PDFs
+> [!TIP]
+> The task list may not cover every assignment across all courses, and time-based status does not reflect actual submission status. Please allow extra time when Liru Cloud responds slowly, and always rely on the official platform.
 
-### 4. Exam Arrangements
+</details>
 
-- Check current and previous semester exam schedules
-- View exam times, locations, seat numbers, and more
-- See exam countdowns and export an exam spreadsheet
+<details>
+<summary><strong>🏅 Grades &amp; Academics: Grades · Electronic Certificates · Academic Progress</strong></summary>
 
-### 5. Course Selection
+<br>
 
-- Browse available courses, course details, and remaining places during selection periods
-- Select courses, view your selections, and drop courses
-- Choose whether to confirm before selecting a course
+**4. Grades**
+- Browse current and historical semester grades alongside second-type course records
+- Inspect coursework, final exam, and overall score breakdowns with weightings
+- Export grade tables with one tap
 
-### 6. Notifications, Files, and Messages
+**5. Electronic Certificates**
+- Request official electronic transcripts and academic certificates
+- Configure date ranges and language options, then preview and download PDFs locally
 
-- Read academic notices, files, and messages
-- Switch between unread and read messages
-- Open details and download attachments
+**6. Academic Progress**
+- Track GPA, course counts, and credit completion progress
+- Explore your curriculum plan by category with grades, semesters, hours, and completion status
 
-### 7. My
+</details>
 
-- View your name, student ID, college, major, and class
-- Save login information and manage your account
-- Switch between Sky Blue & White and Solarized Light themes
-- Open announcements, help, feedback, and about
+<details>
+<summary><strong>🗂️ Enrollment &amp; Evaluation: Course Selection · Filtered Results · Student Evaluation</strong></summary>
 
-### 8. Student Evaluation
+<br>
 
-- View courses to evaluate and the numbers of unevaluated, saved, and submitted evaluations
-- Rate each item or select Strongly Agree for all items at once
-- Add comments, save a draft, or submit an evaluation
-- View evaluations you have already submitted
+**7. Course Selection**
+- Browse open courses, details, and remaining seats during enrollment periods
+- Add or drop courses and optionally require confirmation before submitting a selection
 
-### 9. AI Assistant
+**8. Filtered Course Results**
+- View courses filtered out after selection rounds conclude
+- Tap any entry for instructor, section, time, and classroom details, and pull to refresh
 
-- Send messages, read responses as they appear, and stop a response at any time
-- Create multiple conversations and view, switch, rename, or delete chat history
-- Long-press to copy a message and regenerate a response when needed
-- Retry a failed message and continue editing unsent text after switching conversations
-- Read tables, code, and mathematical formulas
+**9. Student Evaluation**
+- See counts of unevaluated, saved, and submitted courses at a glance
+- Rate items individually or fill Strongly Agree all at once, add comments, save drafts, submit, and review past submissions
 
-### 10. Filtered Course Results
+</details>
 
-- View courses filtered out during course selection
-- Tap to see the instructor, class section, time, location, and other details
-- Refresh to check the latest results
+<details>
+<summary><strong>💬 Campus &amp; Experience: Notices / Files / Messages · AI Assistant · Profile</strong></summary>
 
-### 11. Academic Progress
+<br>
 
-- Check your GPA, course counts, and credit progress
-- Browse your curriculum plan and expand course requirements
-- View course grades, semesters, hours, and study status
-- Pull to refresh for the latest information
+**10. Notices, Files &amp; Messages**
+- Read academic notices, files, and inbox messages with unread/read separation
+- Open full details and download attached files
 
----
+**11. AI Assistant**
+- Real-time streaming replies with stop, regenerate, and failed-message retry controls
+- Create, switch, rename, and delete multiple conversations while keeping unsent drafts intact; long-press to copy
+- Clean rendering for Markdown tables, code blocks, and mathematical formulas
 
-## Where to Find Features
+**12. Profile (My)**
+- View your name, student ID, college, major, and class, and manage saved credentials and sessions
+- Switch between **Sky Blue & White** and **Solarized Light** themes
+- Quick access to announcements, help, feedback, and version details
 
-The bottom bar has five pages: **Schedule, Grades, Exams, Course Selection, and My**.
-
-- **Schedule menu**: settings, export, academic calendar, notices, files, messages, student evaluation, filtered course results, and academic progress.
-- **Grades menu**: second-type course grades and electronic certificates.
-- **Course Selection tools**: preferences, course favorites, and scheduled course selection.
-- **My**: account, themes, announcements, AI assistant, help, feedback, and about.
-
-Images in the academic calendar, announcements, feedback, and certificates can be viewed full screen. Double-tap or pinch to zoom; tap the image or black background to close.
-
----
-
-## Requirements
-
-- Android 7.0 or later
-- A working internet connection for queries, login, and downloads
+</details>
 
 ---
 
-## Installation & Running
+## Navigation Map
 
-### Install Release APK Directly
+The bottom navigation bar provides **5 primary tabs**, with secondary tools organized inside each tab's menu:
 
-1. Go to the `Releases` page of the GitHub repository
-2. Download the APK file for the corresponding version
-3. Complete installation on your Android device
-4. Follow the instructions shown by Android to finish installation
+| Bottom Tab | Primary View | Menu / Quick Tools |
+| :--- | :--- | :--- |
+| **Schedule** | Weekly timetable, week switcher, course details | Schedule settings, PDF export, academic calendar, academic progress, Liru Cloud tasks, notices, files, messages, student evaluation, filtered results |
+| **Grades** | Semester grades, score details, table export | Second-type course grades, electronic certificates |
+| **Exams** | Exam timetable, seat numbers, countdowns, export | — |
+| **Courses** | Course catalog, enrollment &amp; drop management | Preferences, favorite courses, scheduled enrollment |
+| **Profile (My)** | Student profile &amp; login status | Account management, themes, announcements, AI assistant, help, feedback, about |
 
-> Note: Since the source code is not publicly available in this repository, regular users only need to download the APK from `Releases`.
-
----
-
-## Configuration Notes
-
-### 1. Semester & Schedule Settings
-
-When using schedule-related features for the first time, it is recommended to check:
-
-- Start date of the semester
-- Current semester
-- Total number of weeks
-- Class start/end times
-- Campus-specific schedule rules
-
-If your campus has different schedule times from the default values, you can adjust them in the settings.
-
-### 2. Login Information
-
-The app may require you to provide student ID, password, or login credentials to access academic data.
-
-Recommendations:
-
-- Confirm your account password is correct
-- Only save login status on trusted devices
-- Re-login promptly after account changes
-
-### 3. Export & Download
-
-Some features support exporting PDF or table files, which typically require:
-
-- Stable network connection
-- Sufficient storage space on your device
+> [!TIP]
+> **Full-screen image viewer**: Images in the academic calendar, announcements, feedback, and certificates support double-tap or pinch-to-zoom; tap the image or dark backdrop to dismiss.
 
 ---
 
-## Privacy & Data Notes
+## Getting Started
 
-### Privacy Protection
+### Requirements
+- **OS**: Android 7.0 or later
+- **Network**: Active internet connection for login, queries, and exports
 
-This app does not store user academic passwords. Login credentials are only used for interaction with the university's academic system to ensure account security.
+### Installation
+1. Open the **[Releases page](https://github.com/AlgoZZi/ScnuJwxt-APK/releases)** and download the latest APK (or pick an earlier tag for historical versions).
+2. Open the APK on your Android device and follow the system installer prompts.
+3. If Android displays an unknown-source warning, verify the file came directly from this repository's official Releases page and that your device meets the minimum OS version.
 
-### Data Collection
-
-Only necessary device identifiers are collected for early beta testing and post-release qualification verification and feedback tracking. No other purposes.
-
-### Data Source
-
-All data including schedules, grades, and exams comes from the official SCNU academic system. Data displayed in the app is cached at login. To view the latest information, refresh or re-login. Do not use in-app data as the sole reference for important matters such as exams or course selection. Always refer to the official academic system website.
-
----
-
-## Release Notes
-
-This repository only provides APK release files for direct download and installation.
-
-- For the latest version, go to `Releases`
-- For historical versions, select the corresponding tag on the `Releases` page
-- If installation fails, confirm your device's Android version meets the minimum requirements
-- If the system prompts a security warning, confirm the APK source is the official release page of this repository
+### First-Time Checklist
+- **Verify schedule settings**: Check the semester start date, current term, total weeks, and your campus class period timings on first launch.
+- **Keep credentials safe**: Make sure your student ID and password are accurate, save login state only on trusted devices, and sign in again after changing your password.
+- **Exports &amp; downloads**: Ensure stable connectivity and sufficient free storage when saving PDFs or spreadsheets.
 
 ---
 
+## Privacy & Disclaimer
 
+| Area | Policy |
+| :--- | :--- |
+| **Local Storage** | Credentials and sessions saved in Personal Account stay locally on your device for official SCNU authentication and access to the academic system and Liru Cloud. Save credentials only on devices you trust. |
+| **Minimal Collection** | Only essential device identifiers are collected for beta/release eligibility checks and feedback tracking—never for any other purpose. |
+| **Official Data Sources** | Schedules, grades, and exam data come from SCNU's official academic system; task lists come from Liru Cloud. Local caches may lag behind live updates—refresh or re-authenticate when needed. |
 
-## Version Information
-
-App version described in this guide; check GitHub `Releases` for release availability:
-
-- **App Name**: SCNU Academic Assistant
-- **Version**: `3.1` (v3.1)
-
-To confirm the currently installed version, refer to the app's "About" page or the GitHub `Releases` page.
-
-Each version typically includes:
-
-- Version number
-- Update content
-- Fixed issues
-- Known limitations
-- Release date
-- Corresponding APK file name
+> [!IMPORTANT]
+> **Disclaimer**: This is an unofficial convenience tool and carries no official university service responsibilities. Do not rely on in-app data as your sole reference for exams, course selection, or assignment submissions—always verify against SCNU's official platforms. While the developer strives to address issues caused by system updates, API changes, network conditions, or data delays, no guarantees are made. Please use this app in compliance with university regulations.
 
 ---
 
-## Service & Disclaimer
+## Version & Feedback
 
-### Service Period
+| App Name | Current Version | Planned Maintenance | Feedback Channel |
+| :--- | :---: | :---: | :--- |
+| **SCNU Academic Assistant** | **`v3.2`** | Tentatively 1 year | In-app **Profile (My) → Feedback** |
 
-The app is tentatively scheduled to operate for one year. During this period, the developer will strive to maintain app stability, perform timely version updates, and fix issues.
-
-### Disclaimer
-
-This application is an unofficial tool for learning and convenience purposes only, and does not assume official academic service responsibilities. The developer will make every effort to fix but does not guarantee against functional unavailability, information discrepancies, etc., caused by academic system changes, account abnormalities, network issues, data delays, interface changes, or user operation errors. Do not use this application for any purposes that violate university regulations.
+<sub>Confirm your installed version via the in-app <strong>About</strong> screen or GitHub <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">Releases</a>. Each release note lists version number, highlights, bug fixes, known limitations, release date, and APK filename.</sub>
 
 ---
 
-## Feedback & Suggestions
+<div align="center">
 
-The app is continuously being optimized. Students are welcome to submit issues and suggestions through the in-app `My - Feedback` feature to help the developer improve functionality and user experience.
+### Acknowledgments
 
----
+Thank you to every student who tested, used, and shared feedback on this project.<br>
+May **SCNU Academic Assistant** make every semester at SCNU a little smoother.
 
-## Acknowledgments
+<br>
 
-Thanks to all students who participated in the beta testing, usage, testing, feedback, and suggestions! May **SCNU Academic Assistant** bring convenience to everyone's academic life!
+<sub><a href="#scnu-academic-assistant--scnujwxt">↑ Back to Top</a></sub>
+
+</div>
