@@ -1,9 +1,5 @@
 <div align="center">
 
-<a href="https://algozzi.github.io/ScnuJwxt-APK/en.html">
-  <img src="docs/assets/app-icon-rounded.png" alt="SCNU Academic Assistant App Icon" width="108" height="108">
-</a>
-
 <h1>SCNU Academic Assistant · ScnuJwxt</h1>
 
 <p><strong>SCNU academics &amp; Liru Cloud, thoughtfully crafted for mobile</strong></p>
@@ -276,6 +272,10 @@ The bottom navigation bar provides **5 primary tabs**, with secondary tools orga
 ---
 
 <div align="center">
+
+<a href="https://algozzi.github.io/ScnuJwxt-APK/en.html">
+  <img src="docs/assets/app-icon-rounded.png" alt="SCNU Academic Assistant App Icon" width="96" height="96">
+</a>
 
 ### Acknowledgments
 

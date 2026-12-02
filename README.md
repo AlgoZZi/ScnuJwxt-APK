@@ -1,9 +1,5 @@
 <div align="center">
 
-<a href="https://algozzi.github.io/ScnuJwxt-APK/">
-  <img src="docs/assets/app-icon-rounded.png" alt="华师教务 App 图标" width="108" height="108">
-</a>
-
 <h1>华师教务 · ScnuJwxt</h1>
 
 <p><strong>把华南师范大学教务系统与砺儒云，装进更轻快的口袋里</strong></p>
@@ -276,6 +272,10 @@
 ---
 
 <div align="center">
+
+<a href="https://algozzi.github.io/ScnuJwxt-APK/">
+  <img src="docs/assets/app-icon-rounded.png" alt="华师教务 App 图标" width="96" height="96">
+</a>
 
 ### 致谢
 
