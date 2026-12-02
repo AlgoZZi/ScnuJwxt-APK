@@ -21,13 +21,13 @@
   <img src="https://img.shields.io/badge/Distribution-APK%20Only-475569?style=flat-square" alt="APK Only">
 </p>
 
+<h3>
+  <a href="https://algozzi.github.io/ScnuJwxt-APK/">🌐 访问官网 · 功能介绍与界面预览 →</a>
+</h3>
+
 <p>
-  <a href="https://algozzi.github.io/ScnuJwxt-APK/">
-    <img src="https://img.shields.io/badge/%E8%AE%BF%E9%97%AE%E5%AE%98%E7%BD%91-%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D%E4%B8%8E%E7%95%8C%E9%9D%A2%E9%A2%84%E8%A7%88-2563EB?style=for-the-badge" alt="访问官网">
-  </a>
-  &nbsp;
   <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">
-    <img src="https://img.shields.io/badge/%E5%89%8D%E5%BE%80%20Releases-%E4%B8%8B%E8%BD%BD%20v3.2%20APK-0F172A?style=for-the-badge" alt="下载 APK">
+    <img src="https://img.shields.io/badge/%E5%89%8D%E5%BE%80%20Releases-%E4%B8%8B%E8%BD%BD%20v3.2%20APK-2563EB?style=for-the-badge" alt="下载 v3.2 APK">
   </a>
 </p>
 
@@ -151,8 +151,7 @@
 - 优先展示本地缓存，无缓存或距上次同步超过 10 分钟自动刷新；支持下拉与手动刷新，失败时保留完整旧缓存
 - 仅用于只读查看，不支持提交作业、在线答题、标记完成或跳转外部浏览器
 
-> [!TIP]
-> 砺儒云任务清单不代表所有课程的全部作业，时间状态也不等同于实际提交状态；平台接口响应较慢时请耐心等待，一切以砺儒云官网为准。
+> **提示**：砺儒云任务清单不代表所有课程的全部作业，时间状态也不等同于实际提交状态；平台接口响应较慢时请耐心等待，一切以砺儒云官网为准。
 
 </details>
 

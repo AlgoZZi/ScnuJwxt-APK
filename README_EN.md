@@ -21,13 +21,13 @@
   <img src="https://img.shields.io/badge/Distribution-APK%20Only-475569?style=flat-square" alt="APK Only">
 </p>
 
+<h3>
+  <a href="https://algozzi.github.io/ScnuJwxt-APK/en.html">🌐 Visit the Official Website · Features &amp; Screenshots →</a>
+</h3>
+
 <p>
-  <a href="https://algozzi.github.io/ScnuJwxt-APK/en.html">
-    <img src="https://img.shields.io/badge/Visit%20Website-Features%20%26%20Screenshots-2563EB?style=for-the-badge" alt="Visit Website">
-  </a>
-  &nbsp;
   <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">
-    <img src="https://img.shields.io/badge/GitHub%20Releases-Download%20v3.2%20APK-0F172A?style=for-the-badge" alt="Download APK">
+    <img src="https://img.shields.io/badge/GitHub%20Releases-Download%20v3.2%20APK-2563EB?style=for-the-badge" alt="Download v3.2 APK">
   </a>
 </p>
 
@@ -151,8 +151,7 @@
 - Displays locally cached tasks first and auto-refreshes when uncached or older than 10 minutes; retains existing cache if a refresh fails
 - Read-only by design: submitting assignments, taking quizzes, marking tasks complete, and opening external browser links are not supported
 
-> [!TIP]
-> The task list may not cover every assignment across all courses, and time-based status does not reflect actual submission status. Please allow extra time when Liru Cloud responds slowly, and always rely on the official platform.
+> **Note:** The task list may not cover every assignment across all courses, and time-based status does not reflect actual submission status. Please allow extra time when Liru Cloud responds slowly, and always rely on the official platform.
 
 </details>
 
