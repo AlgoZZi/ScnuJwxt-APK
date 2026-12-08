@@ -51,37 +51,24 @@
 
 ## 界面预览
 
-<div align="center">
-  <a href="https://algozzi.github.io/ScnuJwxt-APK/">
-    <img src="docs/assets/overview.webp" alt="华师教务：课表、个性配色与个人中心" width="100%">
-  </a>
-</div>
-
-<details>
-<summary><strong>展开查看更多界面预览</strong>（成绩与证书 · 培养方案与选课 · 通知、校历与 AI 助手）</summary>
-
-<br>
-
-<div align="center">
-  <img src="docs/assets/grades-exams.webp" alt="成绩查询、电子证书与考试安排" width="100%">
-  <sub>成绩查询 · 成绩分项 · 电子证书下载 · 考试安排与倒计时</sub>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="docs/assets/academic.webp" alt="学业情况、培养方案与选课中心" width="100%">
-  <sub>学业概览 · 培养方案 · 选课中心 · 已选课程管理</sub>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="docs/assets/campus.webp" alt="通知、文件、消息、校历与 AI 助手" width="100%">
-  <sub>教务通知 · 文件资料 · 站内消息 · 校历查看 · 流式 AI 助手</sub>
-</div>
-
-</details>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/assets/overview.webp" alt="华师教务：课表、个性配色与个人中心" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/assets/grades-exams.webp" alt="成绩查询、电子证书与考试安排" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/assets/academic.webp" alt="学业情况、培养方案与选课中心" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/assets/campus.webp" alt="通知、文件、消息、校历与 AI 助手" width="100%">
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -124,10 +111,7 @@
 
 ## 完整功能
 
-<details open>
-<summary><strong>📚 日常学习：课表 · 考试安排 · 砺儒云任务清单</strong></summary>
-
-<br>
+### 📚 日常学习：课表 · 考试安排 · 砺儒云任务清单
 
 **1. 课表**
 - 按周浏览课程，自动定位当前周并支持左右滑动切换
@@ -149,12 +133,7 @@
 
 > **提示**：砺儒云任务清单不代表所有课程的全部作业，时间状态也不等同于实际提交状态；平台接口响应较慢时请耐心等待，一切以砺儒云官网为准。
 
-</details>
-
-<details>
-<summary><strong>🏅 成绩与学业：成绩查询 · 电子证书 · 学业情况</strong></summary>
-
-<br>
+### 🏅 成绩与学业：成绩查询 · 电子证书 · 学业情况
 
 **4. 成绩**
 - 查看当前及历史学期成绩，以及第二类课程成绩与详情
@@ -169,12 +148,7 @@
 - 总览绩点、已修课程数与学分完成进度
 - 浏览完整培养方案并展开各类课程修读要求、学时与状态，支持下拉刷新
 
-</details>
-
-<details>
-<summary><strong>🗂️ 选课与评教：选课 · 筛除结果查询 · 学生评价</strong></summary>
-
-<br>
+### 🗂️ 选课与评教：选课 · 筛除结果查询 · 学生评价
 
 **7. 选课**
 - 选课开放期间浏览可选课程、详情与剩余容量
@@ -188,12 +162,7 @@
 - 清晰统计待评、已保存和已提交的课程数量
 - 支持逐项评分或一键勾选「完全同意」，支持填写评语、保存草稿、正式提交及查看已评记录
 
-</details>
-
-<details>
-<summary><strong>💬 资讯与体验：通知 / 文件 / 消息 · AI 助手 · 个人中心</strong></summary>
-
-<br>
+### 💬 资讯与体验：通知 / 文件 / 消息 · AI 助手 · 个人中心
 
 **10. 通知、文件、消息**
 - 集中阅读教务通知、文件与站内消息，区分待阅与已阅状态
@@ -208,8 +177,6 @@
 - 展示姓名、学号、学院、专业与班级信息，管理已保存账号与登录态
 - 支持在「晴空蓝白」与「Solarized Light」两套主题间自由切换
 - 集成公告、帮助、反馈与关于页面
-
-</details>
 
 ---
 

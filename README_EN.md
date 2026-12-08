@@ -51,37 +51,24 @@
 
 ## Preview
 
-<div align="center">
-  <a href="https://algozzi.github.io/ScnuJwxt-APK/en.html">
-    <img src="docs/assets/overview.webp" alt="Schedule, Custom Color Palettes, and Profile" width="100%">
-  </a>
-</div>
-
-<details>
-<summary><strong>Show more screenshots</strong> (Grades &amp; Certificates · Curriculum &amp; Enrollment · Notices, Calendar &amp; AI)</summary>
-
-<br>
-
-<div align="center">
-  <img src="docs/assets/grades-exams.webp" alt="Grades, Electronic Certificates, and Exams" width="100%">
-  <sub>Grades · Score Breakdown · Electronic Certificates · Exam Schedules &amp; Countdowns</sub>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="docs/assets/academic.webp" alt="Academic Progress, Curriculum Plan, and Course Selection" width="100%">
-  <sub>Academic Overview · Curriculum Plan · Course Selection · Enrolled Courses</sub>
-</div>
-
-<br>
-
-<div align="center">
-  <img src="docs/assets/campus.webp" alt="Notices, Files, Messages, Calendar, and AI Assistant" width="100%">
-  <sub>Notices · Files · Inbox Messages · Academic Calendar · Streaming AI Assistant</sub>
-</div>
-
-</details>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/assets/overview.webp" alt="Schedule, Custom Color Palettes, and Profile" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/assets/grades-exams.webp" alt="Grades, Electronic Certificates, and Exams" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/assets/academic.webp" alt="Academic Progress, Curriculum Plan, and Course Selection" width="100%">
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/assets/campus.webp" alt="Notices, Files, Messages, Calendar, and AI Assistant" width="100%">
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -124,10 +111,7 @@
 
 ## Features
 
-<details open>
-<summary><strong>📚 Daily Study: Schedule · Exams · Liru Cloud Task List</strong></summary>
-
-<br>
+### 📚 Daily Study: Schedule · Exams · Liru Cloud Task List
 
 **1. Class Schedule**
 - Weekly timetable that jumps straight to the current week and supports swipe navigation
@@ -149,12 +133,7 @@
 
 > **Note:** The task list may not cover every assignment across all courses, and time-based status does not reflect actual submission status. Please allow extra time when Liru Cloud responds slowly, and always rely on the official platform.
 
-</details>
-
-<details>
-<summary><strong>🏅 Grades &amp; Academics: Grades · Electronic Certificates · Academic Progress</strong></summary>
-
-<br>
+### 🏅 Grades & Academics: Grades · Electronic Certificates · Academic Progress
 
 **4. Grades**
 - Browse current and historical semester grades alongside second-type course records
@@ -169,12 +148,7 @@
 - Track GPA, course counts, and credit completion progress
 - Explore your curriculum plan by category with grades, semesters, hours, and completion status
 
-</details>
-
-<details>
-<summary><strong>🗂️ Enrollment &amp; Evaluation: Course Selection · Filtered Results · Student Evaluation</strong></summary>
-
-<br>
+### 🗂️ Enrollment & Evaluation: Course Selection · Filtered Results · Student Evaluation
 
 **7. Course Selection**
 - Browse open courses, details, and remaining seats during enrollment periods
@@ -188,14 +162,9 @@
 - See counts of unevaluated, saved, and submitted courses at a glance
 - Rate items individually or fill Strongly Agree all at once, add comments, save drafts, submit, and review past submissions
 
-</details>
+### 💬 Campus & Experience: Notices / Files / Messages · AI Assistant · Profile
 
-<details>
-<summary><strong>💬 Campus &amp; Experience: Notices / Files / Messages · AI Assistant · Profile</strong></summary>
-
-<br>
-
-**10. Notices, Files &amp; Messages**
+**10. Notices, Files & Messages**
 - Read academic notices, files, and inbox messages with unread/read separation
 - Open full details and download attached files
 
@@ -208,8 +177,6 @@
 - View your name, student ID, college, major, and class, and manage saved credentials and sessions
 - Switch between **Sky Blue & White** and **Solarized Light** themes
 - Quick access to announcements, help, feedback, and version details
-
-</details>
 
 ---
 
