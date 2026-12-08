@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">
-    <img src="https://img.shields.io/badge/Version-v3.2-2563EB?style=flat-square" alt="Version v3.2">
+    <img src="https://img.shields.io/badge/Version-v3.3-2563EB?style=flat-square" alt="Version v3.3">
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-0EA5E9?style=flat-square" alt="Android 7.0+">
   <img src="https://img.shields.io/badge/SCNU-Unofficial-64748B?style=flat-square" alt="SCNU Unofficial">
@@ -23,7 +23,7 @@
 
 <p>
   <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">
-    <img src="https://img.shields.io/badge/GitHub%20Releases-Download%20v3.2%20APK-2563EB?style=for-the-badge" alt="Download v3.2 APK">
+    <img src="https://img.shields.io/badge/GitHub%20Releases-Download%20v3.3%20APK-2563EB?style=for-the-badge" alt="Download v3.3 APK">
   </a>
 </p>
 
@@ -265,7 +265,7 @@ The bottom navigation bar provides **5 primary tabs**, with secondary tools orga
 
 | App Name | Current Version | Planned Maintenance | Feedback Channel |
 | :--- | :---: | :---: | :--- |
-| **SCNU Academic Assistant** | **`v3.2`** | Tentatively 1 year | In-app **Profile (My) → Feedback** |
+| **SCNU Academic Assistant** | **`v3.3`** | Tentatively 1 year | In-app **Profile (My) → Feedback** |
 
 <sub>Confirm your installed version via the in-app <strong>About</strong> screen or GitHub <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">Releases</a>. Each release note lists version number, highlights, bug fixes, known limitations, release date, and APK filename.</sub>
 
