@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">
-    <img src="https://img.shields.io/badge/Version-v3.2-2563EB?style=flat-square" alt="Version v3.2">
+    <img src="https://img.shields.io/badge/Version-v3.3-2563EB?style=flat-square" alt="Version v3.3">
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-0EA5E9?style=flat-square" alt="Android 7.0+">
   <img src="https://img.shields.io/badge/SCNU-Unofficial-64748B?style=flat-square" alt="SCNU Unofficial">
@@ -23,7 +23,7 @@
 
 <p>
   <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">
-    <img src="https://img.shields.io/badge/%E5%89%8D%E5%BE%80%20Releases-%E4%B8%8B%E8%BD%BD%20v3.2%20APK-2563EB?style=for-the-badge" alt="下载 v3.2 APK">
+    <img src="https://img.shields.io/badge/%E5%89%8D%E5%BE%80%20Releases-%E4%B8%8B%E8%BD%BD%20v3.3%20APK-2563EB?style=for-the-badge" alt="下载 v3.3 APK">
   </a>
 </p>
 
@@ -265,7 +265,7 @@
 
 | 应用名称 | 当前版本 | 计划维护周期 | 反馈渠道 |
 | :--- | :---: | :---: | :--- |
-| **华师教务（ScnuJwxt）** | **`v3.2`** | 暂定开服维护一年 | 应用内 **我的 → 反馈** |
+| **华师教务（ScnuJwxt）** | **`v3.3`** | 暂定开服维护一年 | 应用内 **我的 → 反馈** |
 
 <sub>实际安装版本请以应用内「关于」页面或 GitHub <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">Releases</a> 页面说明为准；每个版本发布说明均附带更新内容、问题修复、已知限制、发布日期与对应 APK 文件名。</sub>
 
