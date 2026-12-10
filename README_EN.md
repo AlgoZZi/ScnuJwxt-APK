@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">
-    <img src="https://img.shields.io/badge/Version-v3.3-2563EB?style=flat-square" alt="Version v3.3">
+    <img src="https://img.shields.io/badge/Version-v3.4-2563EB?style=flat-square" alt="Version v3.4">
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-0EA5E9?style=flat-square" alt="Android 7.0+">
   <img src="https://img.shields.io/badge/SCNU-Unofficial-64748B?style=flat-square" alt="SCNU Unofficial">
@@ -23,7 +23,7 @@
 
 <p>
   <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">
-    <img src="https://img.shields.io/badge/GitHub%20Releases-Download%20v3.3%20APK-2563EB?style=for-the-badge" alt="Download v3.3 APK">
+    <img src="https://img.shields.io/badge/GitHub%20Releases-Download%20v3.4%20APK-2563EB?style=for-the-badge" alt="Download v3.4 APK">
   </a>
 </p>
 
@@ -81,18 +81,28 @@
       Opens straight to the current week with smooth horizontal swiping. Customize color palettes, semester start dates, and campus bell schedules, or export your timetable as a PDF.
     </td>
     <td width="50%" valign="top">
-      <strong>📊 Grades &amp; Certificates</strong><br>
-      Review current, past, and second-type course grades with detailed weightings. Apply for, preview, and download official electronic transcripts and certificates in PDF format.
+      <strong>📱 Widgets &amp; Class Reminders</strong> <code>v3.4 NEW</code><br>
+      Includes 2×2, 2×4, and 4×4 schedule widgets with custom backgrounds, blur, opacity, and light/dark modes, plus automatic reminders 1–180 minutes before class.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>📝 Liru Cloud Task List</strong> <code>v3.2 NEW</code><br>
-      Track assignments, quizzes, forums, and workshops across Active, All, and Overdue filters. Instant local cache with progressive background syncing.
+      <strong>🌙 Dark Theme &amp; Adaptive Timetable</strong> <code>v3.4 NEW</code><br>
+      Switch between Light, Solarized Light, Dark, and Follow System—paired with an ink-wash dark splash cover and muted dark schedule cards.
     </td>
     <td width="50%" valign="top">
-      <strong>🎯 Enrollment &amp; Filtered Results</strong><br>
-      Browse available seats and course details during selection windows, manage enrollments with optional double-confirmation, and inspect filtered-out courses afterward.
+      <strong>🎯 Course Search, Filters &amp; Grab Tools</strong> <code>v3.4 NEW</code><br>
+      Server-side keyword search and multi-criteria filtering during enrollment windows, optional double-confirmation protection, and filtered-out course details afterward.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>📊 Grades &amp; Certificates</strong><br>
+      Review current, past, and second-type course grades with detailed weightings. Apply for, preview, and download official electronic transcripts and certificates in PDF format.
+    </td>
+    <td width="50%" valign="top">
+      <strong>📝 Liru Cloud Task List</strong><br>
+      Track assignments, quizzes, forums, and workshops across Active, All, and Overdue filters. Instant local cache with progressive background syncing.
     </td>
   </tr>
   <tr>
@@ -101,8 +111,8 @@
       Track GPA, earned credits, and full curriculum requirements. Complete teaching evaluations item by item or apply Strongly Agree in one tap, with draft saving and history viewing.
     </td>
     <td width="50%" valign="top">
-      <strong>✨ Streaming AI &amp; Dual Themes</strong><br>
-      Multi-session AI chat with live streaming, stop/regenerate controls, and native rendering for tables, code, and LaTeX math. Switch freely between Sky Blue &amp; White and Solarized Light.
+      <strong>✨ Streaming AI Assistant</strong><br>
+      Multi-session AI chat with live streaming, stop/regenerate controls, and native rendering for tables, code, and LaTeX math—kept purely local on your device.
     </td>
   </tr>
 </table>
@@ -116,7 +126,7 @@
 **1. Class Schedule**
 - Weekly timetable that jumps straight to the current week and supports swipe navigation
 - Tap any course to inspect instructor, classroom, periods, campus, credits, and more
-- Customize semester start date, total weeks, class period times, and card color palettes
+- Customize semester start date, total weeks, class period times, and card color palettes (automatically adapts to muted dark cards with accent bars in dark mode)
 - Export your schedule to PDF and browse the official academic calendar
 
 **2. Exam Arrangements**
@@ -152,7 +162,8 @@
 
 **7. Course Selection**
 - Browse open courses, details, and remaining seats during enrollment periods
-- Add or drop courses and optionally require confirmation before submitting a selection
+- Server-side keyword search and multi-criteria advanced filters to locate target sections quickly
+- Select courses, view enrolled courses, and optionally require confirmation before submitting (authorized accounts can manage favorites and scheduled grabbing)
 
 **8. Filtered Course Results**
 - View courses filtered out after selection rounds conclude
@@ -173,10 +184,15 @@
 - Create, switch, rename, and delete multiple conversations while keeping unsent drafts intact; long-press to copy
 - Clean rendering for Markdown tables, code blocks, and mathematical formulas
 
-**12. Profile (My)**
+**12. Home Screen Widgets & Pre-Class Reminders**
+- Three widget layouts (`2×2 Current/Next`, `2×4 Upcoming`, `4×4 Timeline`) with one-tap pinning
+- Independent widget customization for solid colors or custom images, opacity, blur, Light/Dark/System theme mode, and showing tomorrow's schedule after today's classes end
+- Pre-class reminder notifications with 5 / 10 / 15 / 30 min presets or custom lead times (1–180 min)
+
+**13. Profile (My)**
 - View your name, student ID, college, major, and class, and manage saved credentials and sessions
-- Switch between **Sky Blue & White** and **Solarized Light** themes
-- Quick access to announcements, help, feedback, and version details
+- Switch between **Light**, **Solarized Light**, and **Dark** themes with **Follow System** support and an ink-wash dark splash cover
+- Quick access to announcements, categorized help, feedback, device ID, cache clearing, and version details
 
 ---
 
@@ -189,8 +205,8 @@ The bottom navigation bar provides **5 primary tabs**, with secondary tools orga
 | **Schedule** | Weekly timetable, week switcher, course details | Schedule settings, PDF export, academic calendar, academic progress, Liru Cloud tasks, notices, files, messages, student evaluation, filtered results |
 | **Grades** | Semester grades, score details, table export | Second-type course grades, electronic certificates |
 | **Exams** | Exam timetable, seat numbers, countdowns, export | — |
-| **Courses** | Course catalog, enrollment &amp; drop management | Preferences, favorite courses, scheduled enrollment |
-| **Profile (My)** | Student profile &amp; login status | Account management, themes, announcements, AI assistant, help, feedback, about |
+| **Courses** | Course catalog, search &amp; filters, enrollment view | Preferences, favorite courses, scheduled enrollment, instructions |
+| **Profile (My)** | Student profile &amp; login status | Announcements, help, feedback, AI assistant, themes (Dark / Follow System), widgets &amp; reminders, device ID, cache, about |
 
 > [!TIP]
 > **Full-screen image viewer**: Images in the academic calendar, announcements, feedback, and certificates support double-tap or pinch-to-zoom; tap the image or dark backdrop to dismiss.
@@ -232,7 +248,7 @@ The bottom navigation bar provides **5 primary tabs**, with secondary tools orga
 
 | App Name | Current Version | Planned Maintenance | Feedback Channel |
 | :--- | :---: | :---: | :--- |
-| **SCNU Academic Assistant** | **`v3.3`** | Tentatively 1 year | In-app **Profile (My) → Feedback** |
+| **SCNU Academic Assistant** | **`v3.4`** | Tentatively 1 year | In-app **Profile (My) → Feedback** |
 
 <sub>Confirm your installed version via the in-app <strong>About</strong> screen or GitHub <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">Releases</a>. Each release note lists version number, highlights, bug fixes, known limitations, release date, and APK filename.</sub>
 
