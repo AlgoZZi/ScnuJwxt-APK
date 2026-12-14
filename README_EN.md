@@ -1,125 +1,54 @@
 <div align="center">
 
-<h1>SCNU Academic Assistant · ScnuJwxt</h1>
+<a href="https://algozzi.github.io/ScnuJwxt-APK/en.html"><img src="docs/assets/app-icon-rounded.png" width="88" height="88" alt="SCNU Academic"></a>
 
-<p><strong>SCNU academics &amp; Liru Cloud, thoughtfully crafted for mobile</strong></p>
+<h1>SCNU Academic · ScnuJwxt</h1>
+
+<p><strong>Your everyday campus companion.</strong><br>
+An unofficial Android app for students at South China Normal University.</p>
+
+<p><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
 <p>
-  <a href="README.md">简体中文</a> &nbsp;·&nbsp; <strong>English</strong>
-</p>
-
-<p>
-  <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">
-    <img src="https://img.shields.io/badge/Version-v3.5-2563EB?style=flat-square" alt="Version v3.5">
-  </a>
+  <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest"><img src="https://img.shields.io/github/v/release/AlgoZZi/ScnuJwxt-APK?style=flat-square&amp;label=Version&amp;color=2563EB" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-0EA5E9?style=flat-square" alt="Android 7.0+">
   <img src="https://img.shields.io/badge/SCNU-Unofficial-64748B?style=flat-square" alt="SCNU Unofficial">
-  <img src="https://img.shields.io/badge/Distribution-APK%20Only-475569?style=flat-square" alt="APK Only">
 </p>
 
-<h3>
-  <a href="https://algozzi.github.io/ScnuJwxt-APK/en.html">🌐 Visit the Official Website · Features &amp; Screenshots →</a>
-</h3>
+<p><strong><a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">Download latest APK</a></strong> &nbsp;·&nbsp; <a href="https://algozzi.github.io/ScnuJwxt-APK/en.html">Project website ↗</a></p>
 
-<p>
-  <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">
-    <img src="https://img.shields.io/badge/GitHub%20Releases-Download%20v3.5%20APK-2563EB?style=for-the-badge" alt="Download v3.5 APK">
-  </a>
-</p>
-
-<p>
-  <sub>
-    <a href="#preview">Preview</a> &nbsp;·&nbsp;
-    <a href="#highlights">Highlights</a> &nbsp;·&nbsp;
-    <a href="#features">Features</a> &nbsp;·&nbsp;
-    <a href="#navigation-map">Navigation</a> &nbsp;·&nbsp;
-    <a href="#getting-started">Getting Started</a> &nbsp;·&nbsp;
-    <a href="#privacy--disclaimer">Privacy &amp; Disclaimer</a>
-  </sub>
-</p>
+<sub><a href="#preview">Preview</a> · <a href="#highlights">Highlights</a> · <a href="#getting-started">Get started</a> · <a href="#privacy--disclaimer">Privacy</a> · <a href="#disclaimer">Disclaimer</a></sub>
 
 </div>
 
----
-
-**SCNU Academic Assistant** is an **unofficial** Android companion app built for **current students of South China Normal University (SCNU)**. It brings class schedules, grades, exams, course selection, academic progress, electronic certificates, and the **Liru Cloud (Moodle) task list** together in a clean, fast mobile experience.
-
-> [!NOTE]
-> This repository distributes official **APK releases only**; source code is not publicly available. Simply head to [Releases](https://github.com/AlgoZZi/ScnuJwxt-APK/releases) to download and install.
-
----
-
 ## Preview
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/assets/overview.webp" alt="Schedule, Custom Color Palettes, and Profile" width="100%">
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/assets/grades-exams.webp" alt="Grades, Electronic Certificates, and Exams" width="100%">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/assets/academic.webp" alt="Academic Progress, Curriculum Plan, and Course Selection" width="100%">
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/assets/campus.webp" alt="Notices, Files, Messages, Calendar, and AI Assistant" width="100%">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="docs/assets/screens/schedule.webp"><img src="docs/assets/screens/schedule.webp" width="31%" alt="Weekly timetable"></a>
+  <a href="docs/assets/screens/grades.webp"><img src="docs/assets/screens/grades.webp" width="31%" alt="Grades"></a>
+  <a href="docs/assets/screens/tasks.webp"><img src="docs/assets/screens/tasks.webp" width="31%" alt="Moodle tasks"></a>
+</p>
 
----
+<p align="center">
+  <sub>Weekly timetable · Grades · Moodle tasks (sample data)</sub><br>
+  <a href="https://algozzi.github.io/ScnuJwxt-APK/en.html#features"><strong>Explore more screens and features on the website →</strong></a>
+</p>
 
 ## Highlights
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>📅 Weekly Schedule &amp; Calendar</strong><br>
-      Opens straight to the current week with smooth horizontal swiping; local-cache-first loading with auto-sync on term switch, customizable color palettes, semester start dates, bell schedules, and PDF export.
-    </td>
-    <td width="50%" valign="top">
-      <strong>📱 Widgets &amp; Class Reminders</strong><br>
-      Includes 2×2, 2×4, and 4×4 schedule widgets with custom backgrounds, blur, opacity, and light/dark modes, plus automatic reminders 1–180 minutes before class.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🎨 Themes, Splash Covers &amp; Local Avatar</strong> <code>v3.5 NEW</code><br>
-      Switch between Clear Sky Blue, Solarized Light, Dark, and Follow System with matching calligraphic splash covers and dark timetable cards; tap your avatar to crop and customize locally per student ID.
-    </td>
-    <td width="50%" valign="top">
-      <strong>🎯 Course Search, Filters &amp; Grab Tools</strong><br>
-      Server-side keyword search and multi-criteria filtering during enrollment windows, optional double-confirmation protection, and filtered-out course details afterward.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>📊 Grades &amp; Certificates</strong><br>
-      Review current, past, and second-type course grades with detailed weightings. Apply for, preview, and download official electronic transcripts and certificates in PDF format.
-    </td>
-    <td width="50%" valign="top">
-      <strong>📝 Liru Cloud Task List</strong><br>
-      Track assignments, quizzes, forums, and workshops across Active, All, and Overdue filters. Instant local cache with progressive background syncing.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🎓 Academic Progress &amp; Evaluation</strong><br>
-      Track GPA, earned credits, and full curriculum requirements. Complete teaching evaluations item by item or apply Strongly Agree in one tap, with draft saving and history viewing.
-    </td>
-    <td width="50%" valign="top">
-      <strong>✨ Streaming AI Assistant</strong><br>
-      Multi-session AI chat with live streaming, stop/regenerate controls, and native rendering for tables, code, and LaTeX math—kept purely local on your device.
-    </td>
-  </tr>
-</table>
+| Feature | What you can do |
+| --- | --- |
+| Timetable | Check classes offline, customize times and colors, and export a PDF. |
+| Moodle | Review assignments, quizzes and discussions by deadline. |
+| Grades | Check GPA and grade breakdowns, and request transcripts and certificates. |
+| Exams | Check times, rooms and countdowns, and export your exam schedule. |
+| Courses | Filter classes, confirm enrollment and track credits toward your degree. |
+| Campus life | Read notices and messages, download files and evaluate courses. |
+| Widgets and themes | Add timetable widgets, set reminders and choose Light, Dark or Solarized Light. |
+| AI assistant | Ask how to use the app, manage conversations and read code, tables and formulas. |
 
----
-
-## Features
+<details>
+<summary><strong>All features</strong></summary>
 
 ### 📚 Daily Study: Schedule · Exams · Liru Cloud Task List
 
@@ -131,7 +60,7 @@
 - Export your schedule to PDF and browse the official academic calendar
 
 **2. Exam Arrangements**
-- View exam schedules for current and previous semesters with dates, venues, and seat numbers
+- View exam schedules for current and previous semesters with dates, rooms and campuses
 - Built-in countdowns and spreadsheet export for exam lists
 
 **3. Liru Cloud (Moodle) Task List**
@@ -181,6 +110,7 @@
 - Open full details and download attached files
 
 **11. AI Assistant**
+- Get step-by-step help with the app. Try asking “How do I change the semester start date?” or “Where can I turn on class reminders?”
 - Real-time streaming replies with stop, regenerate, and failed-message retry controls
 - Create, switch, rename, and delete multiple conversations while keeping unsent drafts intact; long-press to copy
 - Clean rendering for Markdown tables, code blocks, and mathematical formulas
@@ -192,12 +122,13 @@
 
 **13. Profile (My)**
 - View your name, student ID, college, major, and class, and tap your avatar to customize it (pick from gallery, crop freely, view full screen, or reset to default; stored locally per student ID and never uploaded)
-- Manage saved credentials and sessions, and switch between **Clear Sky Blue**, **Solarized Light**, and **Dark** themes with **Follow System** support and matching calligraphic splash covers
+- Manage saved credentials and sessions, and switch between **Light**, **Solarized Light**, and **Dark** themes with **Follow System** support and matching calligraphic splash covers
 - Quick access to announcements (with offline cache preservation), categorized help, feedback, SHA-256 verified in-app updates over HTTPS, cache clearing, and about
 
----
+</details>
 
-## Navigation Map
+<details>
+<summary><strong>Navigation map · Where to find each tool</strong></summary>
 
 The bottom navigation bar provides **5 primary tabs**, with secondary tools organized inside each tab's menu:
 
@@ -205,23 +136,25 @@ The bottom navigation bar provides **5 primary tabs**, with secondary tools orga
 | :--- | :--- | :--- |
 | **Schedule** | Weekly timetable, week switcher, course details | Schedule settings, PDF export, academic calendar, academic progress, Liru Cloud tasks, notices, files, messages, student evaluation, filtered results |
 | **Grades** | Semester grades, score details, table export | Second-type course grades, electronic certificates |
-| **Exams** | Exam timetable, seat numbers, countdowns, export | — |
-| **Courses** | Course catalog, search &amp; filters, enrollment view | Preferences, favorite courses, scheduled enrollment, instructions |
-| **Profile (My)** | Student profile, custom local avatar &amp; login status | Announcements, help, feedback, AI assistant, themes (Clear Sky Blue / Solarized Light / Dark &amp; Follow System), widgets &amp; reminders, cache, about |
+| **Exams** | Exam schedule, countdowns and export | — |
+| **Courses** | Course catalog, search &amp; filters, enrollment view | Preferences |
+| **Profile (My)** | Student profile, custom local avatar &amp; login status | Announcements, help, feedback, AI assistant, themes (Light / Solarized Light / Dark &amp; Follow System), widgets &amp; reminders, cache, about |
 
 > [!TIP]
 > **Full-screen image viewer**: Images in the academic calendar, announcements, feedback, and certificates support double-tap or pinch-to-zoom; tap the image or dark backdrop to dismiss.
 
----
+</details>
 
 ## Getting Started
+
+This repository distributes APK releases only. The app source code is not public.
 
 ### Requirements
 - **OS**: Android 7.0 or later
 - **Network**: Active internet connection for login, queries, and exports
 
 ### Installation
-1. Open the **[Releases page](https://github.com/AlgoZZi/ScnuJwxt-APK/releases)** and download the latest APK (or pick an earlier tag for historical versions).
+1. Open the **[latest release](https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest)** and choose the `.apk` file under **Assets**.
 2. Open the APK on your Android device and follow the system installer prompts.
 3. If Android displays an unknown-source warning, verify the file came directly from this repository's official Releases page and that your device meets the minimum OS version.
 
@@ -234,14 +167,18 @@ The bottom navigation bar provides **5 primary tabs**, with secondary tools orga
 
 ## Privacy & Disclaimer
 
-| Area | Policy |
-| :--- | :--- |
-| **Local Storage** | Credentials and sessions saved in Personal Account, custom avatars (isolated per student ID), AI chat history, and local schedule caches stay strictly on your device and are never uploaded to the developer's server. Save credentials only on devices you trust. |
-| **Direct Connection &amp; Companion Scope** | All core academic features—sign-in, schedules, grades, exams, course enrollment, certificates, and Liru Cloud—**communicate directly between your phone and SCNU's official systems without passing through any third-party server**. The companion service uses HTTPS / WSS encryption solely for delivering SHA-256 verified app updates, announcements, feedback, and anti-abuse tokens—never collecting passwords, schedules, or grades. |
-| **Official Data Sources** | Schedules, grades, and exam data come from SCNU's official academic system; task lists come from Liru Cloud. Local caches may lag behind live updates—refresh or re-authenticate when needed. |
+- **On your device** — Saved credentials, sessions, cached timetables, avatars and AI chat history are stored locally. Save credentials only on a device you trust.
+- **University systems** — Sign-in, timetables, grades, exams, registration and certificates connect directly to SCNU systems. Moodle authenticates separately with saved credentials when refreshing tasks.
+- **Supporting services** — Updates, announcements, feedback and anti-abuse identifiers use HTTPS or WSS. In-app updates verify the APK’s SHA-256 checksum.
+- **AI assistant** — Sending a question shares the message and relevant conversation context with the chat service. Keep passwords and verification codes out of chats and feedback.
 
-> [!IMPORTANT]
-> **Disclaimer**: This is an unofficial convenience tool and carries no official university service responsibilities. Do not rely on in-app data as your sole reference for exams, course selection, or assignment submissions—always verify against SCNU's official platforms. While the developer strives to address issues caused by system updates, API changes, network conditions, or data delays, no guarantees are made. Please use this app in compliance with university regulations.
+## Disclaimer
+
+**SCNU Academic is an independent, unofficial app.** It does not provide official services on behalf of South China Normal University.
+
+Always confirm exam arrangements, course registration and assignment submissions on the university’s official platforms. Follow university rules when using the app.
+
+University system upgrades, API changes, network issues, data delays or user errors may cause inaccuracies or temporary disruptions. The developer will do their best to resolve issues but does not guarantee uninterrupted service or complete accuracy.
 
 ---
 
@@ -249,7 +186,7 @@ The bottom navigation bar provides **5 primary tabs**, with secondary tools orga
 
 | App Name | Current Version | Planned Maintenance | Feedback Channel |
 | :--- | :---: | :---: | :--- |
-| **SCNU Academic Assistant** | **`v3.5`** | Tentatively 1 year | In-app **Profile (My) → Feedback** |
+| **SCNU Academic** | **`v3.5`** | Tentatively 1 year | In-app **Profile (My) → Feedback** |
 
 <sub>Confirm your installed version via the in-app <strong>About</strong> screen or GitHub <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">Releases</a>. Each release note lists version number, highlights, bug fixes, known limitations, release date, and APK filename.</sub>
 
@@ -257,17 +194,13 @@ The bottom navigation bar provides **5 primary tabs**, with secondary tools orga
 
 <div align="center">
 
-<a href="https://algozzi.github.io/ScnuJwxt-APK/en.html">
-  <img src="docs/assets/app-icon-rounded.png" alt="SCNU Academic Assistant App Icon" width="96" height="96">
-</a>
-
 ### Acknowledgments
 
 Thank you to every student who tested, used, and shared feedback on this project.<br>
-May **SCNU Academic Assistant** make every semester at SCNU a little smoother.
+May **SCNU Academic** make every semester at SCNU a little smoother.
 
 <br>
 
-<sub><a href="#scnu-academic-assistant--scnujwxt">↑ Back to Top</a></sub>
+<sub><a href="#scnu-academic--scnujwxt">↑ Back to Top</a></sub>
 
 </div>

@@ -26,6 +26,7 @@
     <link rel="alternate" hreflang="zh-CN" href="index.html" />
     <link rel="alternate" hreflang="en" href="en.html" />
     <link rel="stylesheet" href="style.css" />
+    <script src="release.js" defer></script>
     <script src="site.js" defer></script>
   </head>
   <body id="top">
@@ -65,453 +66,213 @@
     </svg>
 
     <header class="topbar">
-      <a class="brand" href="#" aria-label="华师教务，返回顶部"
-        ><img
-          src="assets/app-icon.png"
-          width="32"
-          height="32"
-          alt=""
-        />华师教务</a
-      >
+      <a class="brand" href="#top"><img src="assets/app-icon-rounded.png" alt="" width="34" height="34">华师教务</a>
       <nav class="topnav" aria-label="主导航">
         <a href="#features">功能介绍</a>
         <a href="#download">下载</a>
-        <a
-          class="github-link"
-          href="https://github.com/AlgoZZi/ScnuJwxt-APK"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="GitHub"
-          ><svg class="icon"><use href="#github-icon" /></svg><span class="github-label">GitHub</span><svg
-            class="icon external"
-          >
-            <use href="#arrow" /></svg
-        ></a>
-        <a class="language-link" href="en.html#top" lang="en" hreflang="en">English</a>
+        <a class="github-link" href="https://github.com/AlgoZZi/ScnuJwxt-APK"><svg class="icon" aria-hidden="true"><use href="#github-icon"/></svg>GitHub ↗</a>
+        <a href="#download" class="floating" hidden><svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg>下载</a>
+        <a class="language-link" href="en.html#top" hreflang="en" lang="en">English</a>
+        <button class="menu" aria-label="目录" aria-controls="contents" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24"><path d="M3 7H21M3 16H21"/></svg></button>
       </nav>
     </header>
-
-    <div class="layout">
-      <aside class="contents" aria-label="页面目录">
-        <a class="contents-title" href="#main">在这一页</a>
-        <nav>
-          <a href="#why"><span>01</span>为什么做它</a>
-          <a href="#features"><span>02</span>课表，随手可查</a>
-          <a href="#grades"><span>03</span>成绩与考试</a>
-          <a href="#academic"><span>04</span>选课与学业</a>
-          <a href="#campus"><span>05</span>校园里的日常</a>
-          <a href="#principles"><span>06</span>使用之前</a>
-          <a href="#download"><span>07</span>下载 Android 版</a>
-          <a href="#faq"><span>08</span>常见问题</a>
-        </nav>
-        <div class="contents-foot">
-          <span class="status-dot"></span>为华师同学而做
+    <aside id="contents" class="contents" aria-label="页面目录">
+      <nav>
+          <a href="#why"><span>01</span>华师教务</a>
+          <a href="#features"><span>02</span>课表</a>
+          <a href="#campus"><span>03</span>校园日常</a>
+          <a href="#grades"><span>04</span>成绩与证书</a>
+          <a href="#exams"><span>05</span>考试安排</a>
+          <a href="#academic"><span>06</span>选课与学业</a>
+          <a href="#themes"><span>07</span>主题与配色</a>
+          <a href="#profile"><span>08</span>我的与反馈</a>
+          <a href="#principles"><span>09</span>隐私与安全</a>
+          <a href="#download"><span>10</span>下载与帮助</a>
+          <a class="mobile-only" href="#faq">常见问题</a><a class="mobile-only" href="https://github.com/AlgoZZi/ScnuJwxt-APK">GitHub ↗</a>
+      </nav>
+    </aside>
+    <main id="main">
+      <section class="hero" id="why">
+        <div class="intro">
+          <div class="eyebrow"><span class="dot"></span>为华南师范大学同学而做</div>
+          <h1>华师教务</h1>
+          <p class="tagline">你的学习好帮手。</p>
+          <p class="summary">上课前查教室，下课后看砺儒云作业。<br>课表、成绩、考试和选课，都在手机上。</p>
+          <div class="actions"><a class="button primary" data-apk href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest"><svg class="icon" aria-hidden="true"><use href="#android-icon"/></svg>下载 Android 版<svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg></a><a class="button secondary" href="#features">探索功能 ↓</a></div>
+          <p class="meta"><span data-version>v3.5</span> · Android 7.0+ · 非官方教务辅助应用</p>
         </div>
-      </aside>
-
-      <main id="main" class="article">
-        <section class="hero" aria-labelledby="title">
-          <h1 id="title">华师教务</h1>
-          <p class="subtitle">
-            课表、成绩、考试、选课，都在一个顺手的 Android App。
-          </p>
-          <div class="meta">
-            <span>仅限 Android</span><span>Android 7.0 及以上</span
-            ><span>非官方教务辅助应用</span>
+        <div class="stack">
+          <a class="phone left" data-view href="assets/screens/grades.webp" aria-label="放大查看 · 成绩查询"><img src="assets/screens/grades.webp" alt="成绩查询" width="1440" height="3200" decoding="async" fetchpriority=high></a>
+          <a class="phone right" data-view href="assets/screens/tasks.webp" aria-label="放大查看 · 砺儒云任务"><img src="assets/screens/tasks.webp" alt="砺儒云任务" width="1440" height="3200" decoding="async" fetchpriority=high></a>
+          <a class="phone center" data-view href="assets/screens/schedule.webp" aria-label="放大查看 · 周课表"><img src="assets/screens/schedule.webp" alt="周课表" width="1440" height="3200" decoding="async" fetchpriority=high></a>
+        </div>
+      </section>
+      <p class="disclaimer">截图使用虚拟演示数据，实际界面以安装版本为准。点击图片可放大查看。</p>
+      <section class="chapter feature" id="features" aria-labelledby="title-features">
+        <div class="copy">
+          <div class="number">02 ── 课表</div>
+          <h2 id="title-features">下一节课，在哪上？</h2>
+          <p>打开就能看到本周课表。左右滑动切换教学周，断网时也能查看已缓存的课程。</p>
+          <div class="choices" aria-label="课表">
+              <a href="assets/screens/schedule.webp" data-note="按星期和节次排课，今天的日期会高亮显示。">周课表</a>
+              <a href="assets/screens/schedule-detail.webp" data-note="点开课程，确认教室、任课教师、校区和上课周次。">课程详情</a>
+              <a href="assets/screens/settings.webp" data-note="按校区选择作息，或自己调整节次。需要纸质课表时，还可以导出 PDF。">课表设置</a>
           </div>
-          <div class="actions">
-            <a
-              class="button primary"
-              href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><svg class="icon"><use href="#android-icon" /></svg>下载 Android
-              版<svg class="icon"><use href="#download-icon" /></svg
-            ></a>
-            <a class="button secondary" href="#features"
-              >看看它能做什么<span aria-hidden="true">↓</span></a
-            >
-          </div>
-          <p class="download-note">APK 安装包 · 从 GitHub Releases 获取</p>
-        </section>
-
-        <figure class="figure hero-figure">
-          <button
-            class="image-button"
-            type="button"
-            data-image="assets/intro.webp"
-            aria-label="放大查看：华师教务一站式教务服务概览"
-          >
-            <img
-              src="assets/intro.webp"
-              alt="华师教务宣传图：应用启动界面与课表、成绩、考试、选课等一站式教务服务概览"
-              width="1600"
-              height="900"
-              fetchpriority="high"
-            />
-            <span class="expand"
-              ><svg class="icon"><use href="#expand-icon" /></svg>查看大图</span
-            >
-          </button>
-          <figcaption>
-            <span>01 / 05</span>华师教务，把常用教务功能放进一个顺手的 App。
-          </figcaption>
+          <p class="note" aria-live="polite">按星期和节次排课，今天的日期会高亮显示。</p>
+        </div>
+        <figure id="schedule-figure">
+          <a class="screen" data-view href="assets/screens/schedule.webp" aria-label="放大查看 · 周课表"><img src="assets/screens/schedule.webp" alt="周课表" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="上一张">←</button><span>1 / 3</span><button class="next" aria-label="下一张">→</button></figcaption>
         </figure>
-
-        <section id="why" class="section">
-          <div class="section-label">01 — 初衷</div>
-          <h2>教务的事，<br />在手机上顺手办好。</h2>
-          <p>
-            上课前查一眼教室，出分后看看成绩，选课时翻翻课程信息。这些事很日常，也值得有一个更方便的入口。
-          </p>
-          <p>
-            「华师教务」是一款面向华南师范大学在校学生的 Android
-            非官方教务辅助应用。它把课表、成绩、考试安排、通知公告和选课信息集中起来，让移动端的浏览与操作更清晰。
-          </p>
-          <p>
-            用
-            <span lang="en">Kotlin · Jetpack Compose · Material 3</span>
-            构建，专注于你真正会用到的校园教务场景。
-          </p>
-          <div class="inline-note">
-            <svg class="icon"><use href="#book-icon" /></svg
-            ><span>为日常提供便利。重要教务信息，始终以学校教务系统为准。</span>
+      </section>
+      <section class="chapter feature" id="campus" aria-labelledby="title-campus">
+        <div class="copy">
+          <div class="number">03 ── 校园日常</div>
+          <h2 id="title-campus">今天还有什么作业？</h2>
+          <p>集中查看砺儒云任务和学校发来的消息。课前翻一下通知，课后再安排作业。</p>
+          <div class="choices" aria-label="校园日常">
+              <a href="assets/screens/tasks.webp" data-note="按时间查看作业、测验和讨论。清单仅供查询，完整任务和提交状态请到砺儒云确认。">砺儒云</a>
+              <a href="assets/screens/notices.webp" data-note="按日期浏览教务通知，点开查看正文和附件。">教务通知</a>
+              <a href="assets/screens/files.webp" data-note="翻页查看学校下发的文件，下载需要的表格和指南。">下发文件</a>
+              <a href="assets/screens/calendar.webp" data-note="按学期查看教学周、假期和考试周安排。">学校校历</a>
+              <a href="assets/screens/evaluation.webp" data-note="逐项评价课程，填写评语，保存草稿后再提交。">学生评价</a>
           </div>
-        </section>
-
-        <section id="features" class="section">
-          <div class="section-label">02 — 课表</div>
-          <h2>下一节上什么，<br />一眼就知道。</h2>
-          <p>
-            按周展开课程安排，自动定位当前周。左右切换周次，点开课程，教师、地点、节次、校区、学分和上课周次都在里面。
-          </p>
-          <ul class="feature-list">
-            <li>
-              <strong>按你的习惯设置。</strong
-              >开学日期、学期总周数、上课时间和学期识别方式，都可以调整。
-            </li>
-            <li>
-              <strong>课表也有自己的颜色。</strong
-              >多套内置课程配色，一键切换，让每周的安排看着更舒服。
-            </li>
-            <li>
-              <strong>带走一份课表。</strong>支持导出当前学期的 PDF
-              课表，也能直接查看学校校历。
-            </li>
-          </ul>
-          <a class="text-link" href="#schedule-figure"
-            >查看课表界面 <span aria-hidden="true">↓</span></a
-          >
-        </section>
-        <figure id="schedule-figure" class="figure">
-          <button
-            class="image-button"
-            type="button"
-            data-image="assets/overview.webp"
-            aria-label="放大查看：华师教务个人中心、课表与课表配色"
-          >
-            <img
-              src="assets/overview.webp"
-              alt="华师教务宣传图：个人中心、周课表和多套课表配色"
-              width="1600"
-              height="900"
-              loading="lazy"
-              decoding="async"
-            />
-            <span class="expand"
-              ><svg class="icon"><use href="#expand-icon" /></svg>查看大图</span
-            >
-          </button>
-          <figcaption>
-            <span>02 / 05</span>从每天打开的课表开始，让学习安排一目了然。
-          </figcaption>
+          <p class="note" aria-live="polite">按时间查看作业、测验和讨论。清单仅供查询，完整任务和提交状态请到砺儒云确认。</p>
+        </div>
+        <figure>
+          <a class="screen" data-view href="assets/screens/tasks.webp" aria-label="放大查看 · 砺儒云"><img src="assets/screens/tasks.webp" alt="砺儒云" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="上一张">←</button><span>1 / 5</span><button class="next" aria-label="下一张">→</button></figcaption>
         </figure>
-
-        <section id="grades" class="section">
-          <div class="section-label">03 — 成绩与考试</div>
-          <h2>每一份努力，<br />都看得更清楚。</h2>
-          <p>
-            按学期查看历史成绩，不只看一个总分。点开成绩详情，平时分、期末分、综合分和各项占比，一起了解。
-          </p>
-          <div class="feature-pair">
-            <div>
-              <h3>成绩，分项看</h3>
-              <p>
-                查看已出分课程、第二类课程成绩，支持导出成绩表格。需要正式材料时，可以申请电子成绩单、电子证明，预览并下载
-                PDF。
-              </p>
-            </div>
-            <div>
-              <h3>考试，提前知</h3>
-              <p>
-                查询本学期及历史学期的考试安排，确认时间、地点、座位号和校区。支持导出考试表格，方便留存。
-              </p>
-            </div>
+      </section>
+      <section class="chapter feature" id="grades" aria-labelledby="title-grades">
+        <div class="copy">
+          <div class="number">04 ── 成绩与证书</div>
+          <h2 id="title-grades">总评是怎么算的？</h2>
+          <p>按学期查成绩，查看总学分和平均绩点。需要留存时，可以把成绩导出为表格。</p>
+          <div class="choices" aria-label="成绩与证书">
+              <a href="assets/screens/grades.webp" data-note="按学分或成绩排序。试试点图中的第一门课，查看分项成绩。">成绩查询</a>
+              <a href="assets/screens/grade-detail.webp" data-note="看看平时、实验和期末成绩各占多少。分项以学校公布的数据为准。">分项成绩</a>
+              <a href="assets/screens/certificate.webp" data-note="申请电子成绩单或证明，预览后下载 PDF。图中为演示样张。">电子证书</a>
           </div>
-        </section>
-        <figure class="figure">
-          <button
-            class="image-button"
-            type="button"
-            data-image="assets/grades-exams.webp"
-            aria-label="放大查看：成绩查询、电子证书与考试安排"
-          >
-            <img
-              src="assets/grades-exams.webp"
-              alt="华师教务宣传图：成绩列表、成绩详情、电子证书、考试列表和考试详情"
-              width="1600"
-              height="900"
-              loading="lazy"
-              decoding="async"
-            />
-            <span class="expand"
-              ><svg class="icon"><use href="#expand-icon" /></svg>查看大图</span
-            >
-          </button>
-          <figcaption>
-            <span>03 / 05</span>从成绩细项到考试座位，把需要的信息放在一起。
-          </figcaption>
+          <p class="note" aria-live="polite">按学分或成绩排序。试试点图中的第一门课，查看分项成绩。</p>
+        </div>
+        <figure>
+          <a class="screen" data-view href="assets/screens/grades.webp" aria-label="放大查看 · 成绩查询"><img src="assets/screens/grades.webp" alt="成绩查询" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="上一张">←</button><span>1 / 3</span><button class="next" aria-label="下一张">→</button></figcaption>
         </figure>
-
-        <section id="academic" class="section">
-          <div class="section-label">04 — 选课与学业</div>
-          <h2>这一学期怎么选，<br />整个学业走到哪。</h2>
-          <p>
-            选课开放时，按课程类型浏览可选课程，查看课程详情与容量，提交选课请求，再到已选列表中确认。
-          </p>
-          <ul class="feature-list">
-            <li>
-              <strong>喜欢的课程，先收藏。</strong
-              >复制课程信息即可添加到收藏列表，收藏内容也支持通过复制粘贴跨设备分享。
-            </li>
-            <li>
-              <strong>培养方案，逐层展开。</strong
-              >查看学业概览、学分进度和培养方案，展开对应模块，按需加载课程列表。
-            </li>
-            <li>
-              <strong>已修、在修、还差什么。</strong
-              >区分已修、在修、未修、未过和课程替代状态，查看课程成绩、绩点及学分。
-            </li>
-            <li>
-              <strong>筛除结果，也有入口。</strong
-              >查询被筛除的课程，查看教学班、教师、上课时间和地点等详情。
-            </li>
-          </ul>
-        </section>
-        <figure class="figure">
-          <button
-            class="image-button"
-            type="button"
-            data-image="assets/academic.webp"
-            aria-label="放大查看：培养方案与选课中心"
-          >
-            <img
-              src="assets/academic.webp"
-              alt="华师教务宣传图：学业概览、培养方案、选课中心、通识课程与已选课程"
-              width="1600"
-              height="900"
-              loading="lazy"
-              decoding="async"
-            />
-            <span class="expand"
-              ><svg class="icon"><use href="#expand-icon" /></svg>查看大图</span
-            >
-          </button>
-          <figcaption>
-            <span>04 / 05</span>选好眼前的课，也了解自己的学业进度。
-          </figcaption>
-        </figure>
-
-        <section id="campus" class="section">
-          <div class="section-label">05 — 校园日常</div>
-          <h2>不止查课表。<br />还有学习里的大小事。</h2>
-          <p>
-            教务通知、下发文件、站内消息，在同一个入口查看。消息分为待阅与已阅，部分通知与文件支持附件下载。
-          </p>
-          <div class="feature-pair">
-            <div>
-              <h3>常用的事，集中处理</h3>
-              <p>
-                查看校历、管理个人信息、完成学生评价。评价支持填写评语、保存草稿与提交，已提交内容可查看。
-              </p>
-            </div>
-            <div>
-              <h3>需要时，问问 AI 助手</h3>
-              <p>
-                支持多会话、流式回复、Markdown
-                和公式显示。助手与教务功能分离，入口按开发者授权显示。
-              </p>
-            </div>
+      </section>
+      <section class="chapter feature" id="exams" aria-labelledby="title-exams">
+        <div class="copy">
+          <div class="number">05 ── 考试安排</div>
+          <h2 id="title-exams">离考试还有几天？</h2>
+          <p>按日期整理考试，切换到「待考」就能专心看接下来的安排。考试时间与地点请以学校最新通知为准。</p>
+          <div class="choices" aria-label="考试安排">
+              <a href="assets/screens/exams.webp" data-note="查看今天、明天和接下来的考试，支持导出考试安排。">考试倒计时</a>
+              <a href="assets/screens/exam-detail.webp" data-note="点开一门考试，核对时间、地点、校区和考试类型。">考试详情</a>
           </div>
-        </section>
-        <figure class="figure">
-          <button
-            class="image-button"
-            type="button"
-            data-image="assets/campus.webp"
-            aria-label="放大查看：通知、文件、消息、校历与 AI 助手"
-          >
-            <img
-              src="assets/campus.webp"
-              alt="华师教务宣传图：通知公告、文件资料、站内消息、校历查询与 AI 助手"
-              width="1600"
-              height="900"
-              loading="lazy"
-              decoding="async"
-            />
-            <span class="expand"
-              ><svg class="icon"><use href="#expand-icon" /></svg>查看大图</span
-            >
-          </button>
-          <figcaption>
-            <span>05 / 05</span>把分散的教务信息，整理成顺手的校园日常。
-          </figcaption>
+          <p class="note" aria-live="polite">查看今天、明天和接下来的考试，支持导出考试安排。</p>
+        </div>
+        <figure>
+          <a class="screen" data-view href="assets/screens/exams.webp" aria-label="放大查看 · 考试倒计时"><img src="assets/screens/exams.webp" alt="考试倒计时" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="上一张">←</button><span>1 / 2</span><button class="next" aria-label="下一张">→</button></figcaption>
         </figure>
-
-        <section id="principles" class="section">
-          <div class="section-label">06 — 使用之前</div>
-          <h2>方便之外，<br />这些也请了解。</h2>
-          <p>
-            <strong>这是一个非官方工具。</strong
-            >应用不承担学校官方教务服务职责，仅供学习与便利使用。请确认自己具备合法访问学校教务系统的权限，并遵守学校规定。
-          </p>
-          <p>
-            课表、成绩、考试等数据来自学校教务系统。应用内信息可能存在缓存或延迟，请刷新或重新登录获取最新数据。考试、选课等重要事项，请务必以学校官方信息为准。
-          </p>
-          <p>
-            应用包含资格验证与设备标识相关能力，部分功能受版本或授权状态影响。使用前请阅读仓库说明，在可信设备上登录和使用。
-          </p>
-          <a
-            class="text-link"
-            href="https://github.com/AlgoZZi/ScnuJwxt-APK#隐私与数据说明"
-            target="_blank"
-            rel="noopener noreferrer"
-            >阅读完整项目与隐私说明 <svg class="icon"><use href="#arrow" /></svg
-          ></a>
-        </section>
-
-        <section id="download" class="section download-section">
-          <div class="section-label">07 — 下载</div>
-          <img
-            class="download-app-icon"
-            src="assets/app-icon.png"
-            width="72"
-            height="72"
-            alt="华师教务 App 图标"
-            loading="lazy"
-          />
-          <h2>下一次查教务，<br />试试在手机上。</h2>
-          <p>
-            面向华南师范大学在校学生。<br />仅提供 Android APK，支持 Android 7.0
-            及以上。
-          </p>
-          <div class="actions">
-            <a
-              class="button primary"
-              href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><svg class="icon"><use href="#download-icon" /></svg>前往下载
-              APK<svg class="icon"><use href="#arrow" /></svg></a
-            ><a
-              class="text-link"
-              href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases"
-              target="_blank"
-              rel="noopener noreferrer"
-              >历史版本 <span aria-hidden="true">↗</span></a
-            >
+      </section>
+      <section class="chapter feature" id="academic" aria-labelledby="title-academic">
+        <div class="copy">
+          <div class="number">06 ── 选课与学业</div>
+          <h2 id="title-academic">还差多少学分？</h2>
+          <p>对照培养方案了解修读进度。选课开放后，按类别和条件筛选课程，收藏感兴趣的教学班。</p>
+          <div class="choices" aria-label="选课与学业">
+              <a href="assets/screens/courses.webp" data-note="查看选课轮次、开放时间和已选学分。提交后请到已选列表核对结果。">选课中心</a>
+              <a href="assets/screens/course-detail.webp" data-note="对比教师、时间、地点和容量，安排好一周的课程。">教学班详情</a>
+              <a href="assets/screens/progress.webp" data-note="展开培养方案，按模块查看已获学分和未修课程。此图为按应用布局重绘的示意图。">学业情况</a>
           </div>
-          <p class="download-note">
-            进入发布页后，展开 Assets，选择 .apk 文件下载。
-          </p>
-        </section>
-
-        <section id="faq" class="section faq">
-          <div class="section-label">08 — 常见问题</div>
-          <h2>你可能还想知道。</h2>
-          <details>
-            <summary>这是学校官方开发的 App 吗？</summary>
-            <div>
-              <p>
-                这是面向华南师范大学在校学生的非官方教务辅助工具，与学校官方客户端无关。所有重要教务事项均以学校教务系统及官方通知为准。
-              </p>
-            </div>
-          </details>
-          <details>
-            <summary>iPhone 或电脑可以安装吗？</summary>
-            <div>
-              <p>
-                目前仅提供 Android APK 安装包，要求 Android 7.0 或更高版本，没有
-                iOS
-                或桌面版本。这个网页用于介绍和下载应用，本身不能查询教务数据。
-              </p>
-            </div>
-          </details>
-          <details>
-            <summary>下载以后，应该怎么安装？</summary>
-            <div>
-              <p>
-                前往 GitHub Releases，下载发布版本中的 .apk 文件，在 Android
-                手机上打开安装。若系统提示，请为你使用的浏览器或文件管理器开启「安装未知应用」权限。请核对安装包来自
-                AlgoZZi/ScnuJwxt-APK 仓库。
-              </p>
-            </div>
-          </details>
-          <details>
-            <summary>为什么有些功能没有显示？</summary>
-            <div>
-              <p>
-                部分功能会随应用版本、教务系统开放时间和授权状态变化。AI
-                助手入口按开发者授权显示，选课功能需要在学校开放的时间内使用。
-              </p>
-            </div>
-          </details>
-          <details>
-            <summary>数据不更新，或者遇到了问题怎么办？</summary>
-            <div>
-              <p>
-                先尝试刷新或重新登录，检查账号与网络状态。如果仍然有问题，可以通过应用内「我的
-                → 反馈」提交问题和建议。
-              </p>
-            </div>
-          </details>
-          <details>
-            <summary>可以在 GitHub 找到 App 源码吗？</summary>
-            <div>
-              <p>
-                目前该仓库用于项目介绍及 APK 发布，不公开 App 源码。可以在
-                Releases 获取安装包，或阅读 README 了解完整功能与使用说明。
-              </p>
-            </div>
-          </details>
-        </section>
-
-        <footer class="footer">
-          <a class="footer-brand" href="#main"
-            >华师教务<span>你的学习好帮手。</span></a
-          >
-          <p>非官方教务辅助应用 · 为华师同学而做</p>
+          <p class="note" aria-live="polite">查看选课轮次、开放时间和已选学分。提交后请到已选列表核对结果。</p>
+        </div>
+        <figure>
+          <a class="screen" data-view href="assets/screens/courses.webp" aria-label="放大查看 · 选课中心"><img src="assets/screens/courses.webp" alt="选课中心" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="上一张">←</button><span>1 / 3</span><button class="next" aria-label="下一张">→</button></figcaption>
+        </figure>
+      </section>
+      <section class="chapter feature" id="themes" aria-labelledby="title-themes">
+        <div class="copy">
+          <div class="number">07 ── 主题与配色</div>
+          <h2 id="title-themes">给课表换个颜色。</h2>
+          <p>白天看浅色，晚上切深色，也可以跟随系统。换套课程配色，同一周的安排看起来就不一样。</p>
+          <div class="choices" aria-label="主题与配色">
+              <a href="assets/screens/schedule.webp" data-note="浅色背景搭配彩色课程卡片。">浅色</a>
+              <a href="assets/screens/dark.webp" data-note="深色模式降低卡片饱和度，用侧边色条区分课程。">深色</a>
+              <a href="assets/screens/colors.webp" data-note="打开课表左上角的调色盘，挑一套喜欢的配色。">课程配色</a>
+          </div>
+          <p class="note" aria-live="polite">浅色背景搭配彩色课程卡片。</p>
+        </div>
+        <figure>
+          <a class="screen" data-view href="assets/screens/schedule.webp" aria-label="放大查看 · 浅色"><img src="assets/screens/schedule.webp" alt="浅色" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="上一张">←</button><span>1 / 3</span><button class="next" aria-label="下一张">→</button></figcaption>
+        </figure>
+      </section>
+      <section class="chapter feature" id="profile" aria-labelledby="title-profile">
+        <div class="copy">
+          <div class="number">08 ── 我的与反馈</div>
+          <h2 id="title-profile">有问题，直接在应用里说。</h2>
+          <p>华师教务由个人开发和维护。遇到问题，或想让某个操作更顺手，欢迎通过「我的 → 反馈」告诉我。</p>
+          <div class="choices" aria-label="我的与反馈">
+              <a href="assets/screens/profile.webp" data-note="管理个人账号和头像，调整主题、桌面组件与课前通知。">个人中心</a>
+              <a href="assets/screens/feedback.webp" data-note="附上复现步骤和脱敏截图，查看处理进度，继续回复。">问题反馈</a>
+          </div>
+          <p class="note" aria-live="polite">管理个人账号和头像，调整主题、桌面组件与课前通知。</p>
+        </div>
+        <figure>
+          <a class="screen" data-view href="assets/screens/profile.webp" aria-label="放大查看 · 个人中心"><img src="assets/screens/profile.webp" alt="个人中心" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="上一张">←</button><span>1 / 2</span><button class="next" aria-label="下一张">→</button></figcaption>
+        </figure>
+      </section>
+      <section class="chapter prose" id="principles">
+        <div class="number">09 ── 隐私与安全</div>
+        <h2>你的数据去了哪里？</h2>
+        <dl>
+          <dt>账号与本地缓存</dt><dd>保存的账号密码、登录会话、课表缓存、头像和本机 AI 对话记录保存在设备上。只在自己的可信设备上保存登录信息。</dd>
+          <dt>学校系统</dt><dd>登录、课表、成绩、考试、选退课和电子证书直接连接学校相应系统。砺儒云单独认证，刷新任务时会使用已保存的账号信息。</dd>
+          <dt>更新、反馈与 AI</dt><dd>辅助服务处理更新、公告、设备标识和你提交的反馈。使用 AI 助手时，消息和对话上下文会发送给对话服务。请勿发送密码、验证码或敏感材料。</dd>
+        </dl>
+        <p>本应用是非官方辅助工具。成绩、考试、选课和作业提交等重要事项，请以学校官方平台为准。</p>
+        <a class="text-link" href="https://github.com/AlgoZZi/ScnuJwxt-APK#隐私与声明">查看完整隐私说明 ↗</a>
+      </section>
+      <section class="chapter prose" id="download">
+        <div class="number">10 ── 下载与帮助</div>
+        <div class="download-card">
           <div>
-            <a
-              href="https://github.com/AlgoZZi/ScnuJwxt-APK"
-              target="_blank"
-              rel="noopener noreferrer"
-              >GitHub <span aria-hidden="true">↗</span></a
-            ><a href="#main">回到顶部 ↑</a>
+            <img src="assets/app-icon-rounded.png" width="58" height="58" alt="" loading="lazy">
+            <h2>华师教务 <span data-version>v3.5</span></h2>
+            <p class="meta">Android 7.0+ · <span data-size>22.2 MiB</span> · <time>2026-12-14</time></p>
+            <div class="actions"><a class="button primary" data-apk href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest"><svg class="icon" aria-hidden="true"><use href="#android-icon"/></svg>下载 Android 版<svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg></a><a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases" class="text-link">历史版本 ↗</a></div>
           </div>
-        </footer>
-      </main>
-    </div>
-
-    <dialog class="lightbox" aria-label="宣传图片预览">
-      <div class="lightbox-toolbar">
-        <span id="image-caption">图片预览</span
-        ><button type="button" class="close-lightbox" aria-label="关闭图片预览">
-          <svg class="icon"><use href="#close-icon" /></svg>
-        </button>
+          <div class="qr"><img width="154" height="154" src="assets/download-qr.png" loading="lazy" alt="本页下载区二维码">手机扫码打开下载页</div>
+        </div>
+        <p class="hint">从 GitHub Releases 获取安装包。若进入发布页，请展开 Assets，选择 .apk 文件。微信或 QQ 内请用系统浏览器打开。</p>
+        <div class="links"><a data-release href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">GitHub Releases ↗</a><a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">更新日志 ↗</a><a href="#faq">安装说明 ↓</a></div>
+        <details class="checksum"><summary><span data-version>v3.5</span> · 安装包校验 (SHA-256)</summary><code></code><p>仅适用于上方版本。若文件校验值不一致，请勿安装。</p></details>
+        <div id="faq"><h2>常见问题</h2>
+          <details><summary>这是学校官方应用吗？</summary><p>这是为华南师范大学同学开发的非官方辅助工具。请使用自己的账号并遵守学校规定，重要事项以学校官方系统和通知为准。</p></details>
+          <details><summary>iPhone 或电脑可以安装吗？</summary><p>目前仅提供 Android 7.0 及以上版本的 APK。电脑上可以扫码，在安卓手机上打开下载页。</p></details>
+          <details><summary>为什么下载的是 APK？怎么安装？</summary><p>APK 是 Android 安装包。请从本项目的 GitHub Releases 下载，打开 .apk 文件并按系统提示安装。不要选择 Source code 压缩包。</p></details>
+          <details><summary>微信、QQ 或 GitHub 里下载不了怎么办？</summary><p>在微信或 QQ 右上角菜单中选择「在浏览器打开」。若 GitHub 暂时无法访问，切换网络后重试。不要从来源不明的网盘或镜像下载安装包。</p></details>
+          <details><summary>登录密码会发送到哪里？</summary><p>登录凭据用于学校系统认证。若选择保存密码，应用会在本机保留凭据，砺儒云刷新时也可能用到。请勿将密码填入反馈或聊天。</p></details>
+          <details><summary>课表为什么没有更新？</summary><p>先检查学期、开学日期和校区作息，再联网下拉刷新。登录过期时请重新登录。离线课表显示上次保存的内容。</p></details>
+          <details><summary>为什么砺儒云清单里少了作业？</summary><p>清单仅展示平台任务接口提供的活动。切换到「全部」并刷新，仍有疑问请到课程页面核对截止时间和提交记录。</p></details>
+          <details><summary>如何更新应用？</summary><p>在「我的 → 关于华师教务」检查更新，或从本页获取新版 APK，直接覆盖安装。</p></details>
+          <details><summary>怎么提交问题和建议？</summary><p>打开「我的 → 反馈」，写明应用版本、操作过程和问题表现。上传截图前请遮挡学号、姓名和其他个人信息。</p></details>
+        </div>
+      </section>
+    </main>
+    <footer><strong>华师教务</strong><a href="https://github.com/AlgoZZi/ScnuJwxt-APK">GitHub ↗</a><a href="#top">回到顶部 ↑</a></footer>
+    <dialog class="lightbox" aria-label="界面预览">
+      <div class="tools"><span class="caption"></span>
+        <button class="zoom" aria-label="切换缩放">2×</button>
+        <button class="close" aria-label="关闭预览"><svg class="icon" aria-hidden="true"><use href="#close-icon"/></svg></button>
       </div>
-      <img class="lightbox-image" alt="" />
-      <p>点击空白区域或按 Esc 关闭</p>
+      <div class="viewport"><img alt="" draggable="false"></div>
+      <div class="step"><button class="prev" aria-label="上一张">←</button><span></span><button class="next" aria-label="下一张">→</button></div>
     </dialog>
   </body>
 </html>

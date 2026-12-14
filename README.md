@@ -1,125 +1,53 @@
 <div align="center">
+<a href="https://algozzi.github.io/ScnuJwxt-APK/"><img src="docs/assets/app-icon-rounded.png" width="88" height="88" alt="华师教务"></a>
 
 <h1>华师教务 · ScnuJwxt</h1>
 
-<p><strong>把华南师范大学教务系统与砺儒云，装进更轻快的口袋里</strong></p>
+<p><strong>你的学习好帮手。</strong><br>
+面向华南师范大学在校学生的非官方 Android 教务辅助应用。</p>
+
+<p><strong>简体中文</strong> · <a href="README_EN.md">English</a></p>
 
 <p>
-  <strong>简体中文</strong> &nbsp;·&nbsp; <a href="README_EN.md">English</a>
-</p>
-
-<p>
-  <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">
-    <img src="https://img.shields.io/badge/Version-v3.5-2563EB?style=flat-square" alt="Version v3.5">
-  </a>
+  <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest"><img src="https://img.shields.io/github/v/release/AlgoZZi/ScnuJwxt-APK?style=flat-square&amp;label=Version&amp;color=2563EB" alt="最新版本"></a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-0EA5E9?style=flat-square" alt="Android 7.0+">
   <img src="https://img.shields.io/badge/SCNU-Unofficial-64748B?style=flat-square" alt="SCNU Unofficial">
-  <img src="https://img.shields.io/badge/Distribution-APK%20Only-475569?style=flat-square" alt="APK Only">
 </p>
 
-<h3>
-  <a href="https://algozzi.github.io/ScnuJwxt-APK/">🌐 访问官网 · 功能介绍与界面预览 →</a>
-</h3>
+<p><strong><a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">下载最新版 APK</a></strong> &nbsp;·&nbsp; <a href="https://algozzi.github.io/ScnuJwxt-APK/">访问官网 ↗</a></p>
 
-<p>
-  <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">
-    <img src="https://img.shields.io/badge/%E5%89%8D%E5%BE%80%20Releases-%E4%B8%8B%E8%BD%BD%20v3.5%20APK-2563EB?style=for-the-badge" alt="下载 v3.5 APK">
-  </a>
-</p>
-
-<p>
-  <sub>
-    <a href="#界面预览">界面预览</a> &nbsp;·&nbsp;
-    <a href="#核心亮点">核心亮点</a> &nbsp;·&nbsp;
-    <a href="#完整功能">完整功能</a> &nbsp;·&nbsp;
-    <a href="#入口地图">入口地图</a> &nbsp;·&nbsp;
-    <a href="#快速上手">快速上手</a> &nbsp;·&nbsp;
-    <a href="#隐私与声明">隐私与声明</a>
-  </sub>
-</p>
+<sub><a href="#界面预览">界面预览</a> · <a href="#核心亮点">核心功能</a> · <a href="#快速上手">快速上手</a> · <a href="#隐私与声明">隐私说明</a> · <a href="#免责声明">免责声明</a></sub>
 
 </div>
 
----
-
-**「华师教务」** 是一款面向 **华南师范大学（SCNU）在校学生** 打造的 **非官方** Android 教务辅助应用。它将高频使用的课表、成绩、考试、选课、学业进度、电子证书与 **砺儒云任务清单** 汇聚于清爽顺手的移动端界面之中，告别反复在网页间跳转的繁琐。
-
-> [!NOTE]
-> 本仓库仅用于发布正式版 **APK 安装包**，暂不公开源码。普通同学直接前往 [Releases](https://github.com/AlgoZZi/ScnuJwxt-APK/releases) 下载安装即可。
-
----
-
 ## 界面预览
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/assets/overview.webp" alt="华师教务：课表、个性配色与个人中心" width="100%">
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/assets/grades-exams.webp" alt="成绩查询、电子证书与考试安排" width="100%">
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/assets/academic.webp" alt="学业情况、培养方案与选课中心" width="100%">
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/assets/campus.webp" alt="通知、文件、消息、校历与 AI 助手" width="100%">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="docs/assets/screens/schedule.webp"><img src="docs/assets/screens/schedule.webp" width="31%" alt="周课表"></a>
+  <a href="docs/assets/screens/grades.webp"><img src="docs/assets/screens/grades.webp" width="31%" alt="成绩查询"></a>
+  <a href="docs/assets/screens/tasks.webp"><img src="docs/assets/screens/tasks.webp" width="31%" alt="砺儒云任务清单"></a>
+</p>
 
----
+<p align="center">
+  <sub>周课表 · 成绩查询 · 砺儒云任务清单（演示数据）</sub><br>
+  <a href="https://algozzi.github.io/ScnuJwxt-APK/#features"><strong>去官网查看更多界面和功能演示 →</strong></a>
+</p>
 
 ## 核心亮点
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>📅 周视图课表与校历</strong><br>
-      打开即定位当前周，左右滑动顺畅翻周；本地缓存优先展示、切换学期自动加载，支持多套配色、自定义开学日期与作息，一键导出 PDF 课表与全屏查看校历。
-    </td>
-    <td width="50%" valign="top">
-      <strong>📱 桌面组件与课前通知</strong><br>
-      内置 2×2 / 2×4 / 4×4 三种桌面课表组件，支持背景图、模糊、透明度与深浅模式定制；支持开课前 1～180 分钟自动提醒。
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🎨 多主题封面与本机头像</strong> <code>v3.5 NEW</code><br>
-      支持「晴空蓝白」「Solarized Light」「深色」及「跟随系统」，配套三套专属书法启动封面与暗调课表；支持自定义裁剪头像（按学号仅存本机不上传）。
-    </td>
-    <td width="50%" valign="top">
-      <strong>🎯 选课搜索、筛选与抢课</strong><br>
-      选课期支持服务端关键词搜索与多条件高级筛选，实时查看余量与已选课程，支持二次确认保护；选课结束后可查看被筛除课程详情。
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>📊 成绩分析与电子证书</strong><br>
-      覆盖本学期、历史学期与第二类课程成绩，清晰展开平时、期末分及各项占比；支持申请、预览并下载官方电子成绩单与证明 PDF。
-    </td>
-    <td width="50%" valign="top">
-      <strong>📝 砺儒云任务清单</strong><br>
-      随时查看作业、测验、讨论区与互评活动，按「进行中」「全部」「已过期」分组筛选；本地缓存秒开，分段渐进同步不卡顿。
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>🎓 学业进度与学生评价</strong><br>
-      总览绩点、已修学分与完整培养方案；评教季支持逐项打分或一键「完全同意」，可保存草稿、正式提交并回看历史评价。
-    </td>
-    <td width="50%" valign="top">
-      <strong>✨ 流式 AI 助手</strong><br>
-      支持多会话管理、实时流式回复、随时中止与重新生成，原生渲染表格、代码与数学公式，历史对话仅本地保存。
-    </td>
-  </tr>
-</table>
+| 功能 | 可以做什么 |
+| --- | --- |
+| 课表 | 离线查课表，自定义作息和配色，导出 PDF |
+| 砺儒云 | 按截止时间查看作业、测验和讨论活动 |
+| 成绩与证书 | 查分项成绩与绩点，申请电子成绩单和证明 |
+| 考试 | 查考试时间、地点和倒计时，导出考试安排 |
+| 选课与学业 | 筛选教学班，核对已选课程，查看培养方案和学分进度 |
+| 校园日常 | 阅读通知、下载文件、查看消息和填写课程评价 |
+| 桌面与主题 | 添加课表组件，设置课前提醒，切换浅色、深色和 Solarized Light 主题 |
+| AI 助手 | 解答 App 使用和操作问题，支持多组对话、代码、表格和数学公式 |
 
----
-
-## 完整功能
+<details>
+<summary><strong>展开完整功能说明</strong></summary>
 
 ### 📚 日常学习：课表 · 考试安排 · 砺儒云任务清单
 
@@ -131,7 +59,7 @@
 - 一键导出 PDF 课表，内置学校校历查询
 
 **2. 考试安排**
-- 查询本学期及历史学期的考试时间、地点与座位号
+- 查询本学期及历史学期的考试时间、地点和校区
 - 内置考试倒计时提醒，支持导出考试安排表格
 
 **3. 砺儒云任务清单**
@@ -181,6 +109,7 @@
 - 支持打开正文详情并下载相关附件
 
 **11. AI 助手**
+- 找不到功能入口或不清楚操作步骤时，可以问 AI 助手「怎么修改开学日期？」或「在哪里开启课前提醒？」
 - 流式实时输出回复，可随时停止、重新生成或重试失败消息
 - 支持多对话新建、切换、重命名与删除，切换对话保留草稿，长按即可复制
 - 原生支持 Markdown 表格、代码块与 LaTeX 数学公式渲染
@@ -192,36 +121,39 @@
 
 **13. 我的（个人中心）**
 - 展示姓名、学号、学院、专业与班级信息，支持点击头像自定义（相册选图、自由裁剪、全屏查看大图与恢复默认，按学号仅存本机不上传）
-- 管理已保存账号与登录态，支持「晴空蓝白」「Solarized Light」「深色」三套主题及「跟随系统」自动适配，配套专属书法启动封面
+- 管理已保存账号与登录态，支持「浅色」「Solarized Light」「深色」三套主题及「跟随系统」自动适配，配套专属书法启动封面
 - 集成公告（支持图文与断网缓存保留）、分类帮助、反馈、应用内更新（HTTPS 加密与 SHA-256 校验）、清除缓存与关于页面
 
----
+</details>
 
-## 入口地图
+<details>
+<summary><strong>入口地图 · 在哪里找到各项功能？</strong></summary>
 
 应用底部包含 **5 个主标签页**，所有二级功能均按场景收纳在对应页面的菜单中：
 
-| 底部页面 | 主界面内容 | 右上角菜单 / 快捷工具 |
+| 底部页面 | 主界面内容 | 菜单与快捷工具 |
 | :--- | :--- | :--- |
 | **课表** | 周视图课程表、切换周次与课程详情 | 课表设置、导出、校历、学业情况、砺儒云任务清单、通知、文件、消息、学生评价、筛除结果 |
 | **成绩** | 学期成绩列表、分项详情与导出 | 第二类课成绩、电子证书 |
-| **考试** | 考试安排、座位号、倒计时与导出 | — |
-| **选课** | 可选课程浏览、搜索筛选与已选查看 | 个人偏好、收藏课程、定时抢课、抢课说明 |
-| **我的** | 个人学籍信息、自定义本机头像与账号状态 | 公告、帮助、反馈、AI 助手、主题切换（晴空蓝白 / Solarized Light / 深色与跟随系统）、桌面组件与课前通知、清除缓存、关于 |
+| **考试** | 考试安排、倒计时与导出 | — |
+| **选课** | 可选课程浏览、搜索筛选与已选查看 | 个人偏好 |
+| **我的** | 个人学籍信息、自定义本机头像与账号状态 | 公告、帮助、反馈、AI 助手、主题切换（浅色 / Solarized Light / 深色与跟随系统）、桌面组件与课前通知、清除缓存、关于 |
 
 > [!TIP]
 > **全屏看图手势**：校历、公告、反馈和电子证书中的图片均支持全屏查看——双击或双指捏合缩放，单击图片或黑色背景即可关闭。
 
----
+</details>
 
 ## 快速上手
+
+本仓库仅发布 APK 安装包，暂不公开应用源码。
 
 ### 运行环境
 - **系统要求**：Android 7.0 及以上
 - **网络要求**：登录、查询与导出下载需保持正常联网
 
 ### 三步安装
-1. 前往本仓库的 **[Releases 页面](https://github.com/AlgoZZi/ScnuJwxt-APK/releases)**，下载最新版本的 APK 安装包（历史版本可在同页按 Tag 选择）。
+1. 前往 **[最新发布页](https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest)**，展开 **Assets**，选择以 `.apk` 结尾的安装包。
 2. 在 Android 手机上打开下载好的 APK，按系统指引完成安装。
 3. 若系统提示未知来源风险，请核对文件是否来自本仓库官方发布页，并确认设备满足最低 Android 版本要求。
 
@@ -234,14 +166,18 @@
 
 ## 隐私与声明
 
-| 维度 | 说明 |
-| :--- | :--- |
-| **本机存储** | 在「个人账号」中保存的账号密码与登录会话、自定义头像（按学号隔离）、AI 对话记录及课表本地缓存均只存储在你的本机设备中，绝不上传开发者服务器，请仅在可信设备上保存凭据。 |
-| **直连与辅助服务** | 登录、课表、成绩、考试、选退课、电子证书与砺儒云等**全部核心功能均直接与学校官方系统通信，不经过自建服务器**；辅助后台全程采用 HTTPS / WSS 加密，仅用于版本更新发布（带 SHA-256 校验）、公告下发、问题反馈及基础防刷标识，不收集教务密码、课表或成绩数据。 |
-| **官方数据源** | 课表、成绩、考试等数据均来自华南师范大学官方教务系统，任务清单来自学校砺儒云平台；本地缓存不代表实时状态，请随时刷新或重新登录。 |
+- **本机存储**　保存的账号密码、登录会话、课表缓存、头像和 AI 对话记录保存在本机。请仅在可信设备上保存凭据。
+- **学校系统**　登录、课表、成绩、考试、选退课和电子证书直接连接学校系统。砺儒云刷新任务时会使用已保存的账号信息单独认证。
+- **辅助服务**　更新、公告、反馈和防刷标识通过 HTTPS / WSS 传输。应用内更新会校验安装包的 SHA-256。
+- **AI 助手**　发送问题时，消息和相关对话上下文只会发给对话服务。请勿在对话或反馈中提供密码、验证码等敏感信息。
 
-> [!IMPORTANT]
-> **免责声明**：本应用为非官方辅助工具，仅供日常学习与查询便利，不承担官方教务服务职责。请勿将应用内展示作为考试、选课、提交作业等重要事项的唯一依据，一切以学校相应官方平台最新信息为准。因教务系统升级、接口变更、网络波动、数据延迟或操作不当导致的偏差或不可用，开发者将尽力修复但不作任何保证。请遵守学校相关规定使用。
+## 免责声明
+
+**「华师教务」是个人开发的非官方辅助应用**，仅供日常学习与查询使用，不代表华南师范大学提供官方教务服务。
+
+考试安排、选课结果、作业提交等重要事项，**请以学校官方平台的最新信息为准**。使用本应用时，请遵守学校相关规定。
+
+学校系统升级、接口变更、网络波动、数据延迟或操作不当都可能导致信息偏差或功能暂时不可用。开发者会尽力修复问题，但不保证服务始终可用或信息完全准确。
 
 ---
 
@@ -256,10 +192,6 @@
 ---
 
 <div align="center">
-
-<a href="https://algozzi.github.io/ScnuJwxt-APK/">
-  <img src="docs/assets/app-icon-rounded.png" alt="华师教务 App 图标" width="96" height="96">
-</a>
 
 ### 致谢
 

@@ -15,6 +15,7 @@
     <link rel="alternate" hreflang="zh-CN" href="index.html" />
     <link rel="alternate" hreflang="en" href="en.html" />
     <link rel="stylesheet" href="style.css" />
+    <script src="release.js" defer></script>
     <script src="site.js" defer></script>
   </head>
   <body id="top">
@@ -31,181 +32,213 @@
     </svg>
 
     <header class="topbar">
-      <a class="brand" href="#" aria-label="SCNU Academic, back to top">
-        <img src="assets/app-icon.png" width="32" height="32" alt="" />
-        <span class="brand-name">SCNU Academic</span><span class="brand-short">SCNU</span>
-      </a>
+      <a class="brand" href="#top"><img src="assets/app-icon-rounded.png" alt="" width="34" height="34">SCNU Academic</a>
       <nav class="topnav" aria-label="Main navigation">
         <a href="#features">Features</a>
         <a href="#download">Download</a>
-        <a class="github-link" href="https://github.com/AlgoZZi/ScnuJwxt-APK" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-          <svg class="icon"><use href="#github-icon" /></svg><span class="github-label">GitHub</span><svg class="icon external"><use href="#arrow" /></svg>
-        </a>
-        <a class="language-link" href="index.html#top" lang="zh-CN" hreflang="zh-CN">中文</a>
+        <a class="github-link" href="https://github.com/AlgoZZi/ScnuJwxt-APK"><svg class="icon" aria-hidden="true"><use href="#github-icon"/></svg>GitHub ↗</a>
+        <a href="#download" class="floating" hidden><svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg>Download</a>
+        <a class="language-link" href="index.html#top" hreflang="zh-CN" lang="zh-CN">中文</a>
+        <button class="menu" aria-label="Contents" aria-controls="contents" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24"><path d="M3 7H21M3 16H21"/></svg></button>
       </nav>
     </header>
-
-    <div class="layout">
-      <aside class="contents" aria-label="Table of contents">
-        <a class="contents-title" href="#main">ON THIS PAGE</a>
-        <nav>
-          <a href="#why"><span>01</span>Why we made it</a>
-          <a href="#features"><span>02</span>Your timetable</a>
-          <a href="#grades"><span>03</span>Grades &amp; exams</a>
-          <a href="#academic"><span>04</span>Courses &amp; progress</a>
-          <a href="#campus"><span>05</span>Campus essentials</a>
-          <a href="#principles"><span>06</span>Before you start</a>
-          <a href="#download"><span>07</span>Get the Android app</a>
-          <a href="#faq"><span>08</span>Questions &amp; answers</a>
-        </nav>
-        <div class="contents-foot"><span class="status-dot"></span>Made for SCNU students</div>
-      </aside>
-
-      <main id="main" class="article">
-        <section class="hero" aria-labelledby="title">
-          <h1 id="title">SCNU Academic</h1>
-          <p class="subtitle">Timetables, grades, exams, and courses. All in one app.</p>
-          <div class="meta"><span>Android only</span><span>Android 7.0 or later</span><span>Unofficial academic companion</span></div>
-          <div class="actions">
-            <a class="button primary" href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#android-icon" /></svg>Download for Android<svg class="icon"><use href="#download-icon" /></svg></a>
-            <a class="button secondary" href="#features">Explore the features<span aria-hidden="true">↓</span></a>
+    <aside id="contents" class="contents" aria-label="On this page">
+      <nav>
+          <a href="#why"><span>01</span>Overview</a>
+          <a href="#features"><span>02</span>Timetable</a>
+          <a href="#campus"><span>03</span>Campus life</a>
+          <a href="#grades"><span>04</span>Grades</a>
+          <a href="#exams"><span>05</span>Exams</a>
+          <a href="#academic"><span>06</span>Courses</a>
+          <a href="#themes"><span>07</span>Appearance</a>
+          <a href="#profile"><span>08</span>Profile</a>
+          <a href="#principles"><span>09</span>Privacy</a>
+          <a href="#download"><span>10</span>Download &amp; help</a>
+          <a class="mobile-only" href="#faq">FAQ</a><a class="mobile-only" href="https://github.com/AlgoZZi/ScnuJwxt-APK">GitHub ↗</a>
+      </nav>
+    </aside>
+    <main id="main">
+      <section class="hero" id="why">
+        <div class="intro">
+          <div class="eyebrow"><span class="dot"></span>For South China Normal University students</div>
+          <h1>SCNU Academic</h1>
+          <p class="tagline">Your everyday campus companion.</p>
+          <p class="summary">Check your next class, Moodle assignments, grades and exams. Plan your courses from your phone.</p>
+          <div class="actions"><a class="button primary" data-apk href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest"><svg class="icon" aria-hidden="true"><use href="#android-icon"/></svg>Get the APK<svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg></a><a class="button secondary" href="#features">Explore ↓</a></div>
+          <p class="meta"><span data-version>v3.5</span> · Android 7.0+ · Unofficial app</p>
+        </div>
+        <div class="stack">
+          <a class="phone left" data-view href="assets/screens/grades.webp" aria-label="Enlarge · Grades"><img src="assets/screens/grades.webp" alt="Grades" width="1440" height="3200" decoding="async" fetchpriority=high></a>
+          <a class="phone right" data-view href="assets/screens/tasks.webp" aria-label="Enlarge · Moodle tasks"><img src="assets/screens/tasks.webp" alt="Moodle tasks" width="1440" height="3200" decoding="async" fetchpriority=high></a>
+          <a class="phone center" data-view href="assets/screens/schedule.webp" aria-label="Enlarge · Timetable"><img src="assets/screens/schedule.webp" alt="Timetable" width="1440" height="3200" decoding="async" fetchpriority=high></a>
+        </div>
+      </section>
+      <p class="disclaimer">Images use fictional data. The installed version may look different. Select an image to enlarge.</p>
+      <section class="chapter feature" id="features" aria-labelledby="title-features">
+        <div class="copy">
+          <div class="number">02 ── Timetable</div>
+          <h2 id="title-features">Where’s my next class?</h2>
+          <p>Open the app to see this week’s classes. Swipe between weeks or check a saved timetable offline.</p>
+          <div class="choices" aria-label="Timetable">
+              <a href="assets/screens/schedule.webp" data-note="Find today’s column under the highlighted date.">Week view</a>
+              <a href="assets/screens/schedule-detail.webp" data-note="Check the room, instructor, campus and teaching weeks.">Class details</a>
+              <a href="assets/screens/settings.webp" data-note="Use your campus timetable or set your own class times. Export a PDF for printing.">Timetable settings</a>
           </div>
-          <p class="download-note">APK installer · Available from GitHub Releases</p>
-        </section>
-
-        <figure class="figure hero-figure">
-          <button class="image-button" type="button" data-image="assets/intro.webp" aria-label="Enlarge the SCNU Academic feature overview">
-            <img src="assets/intro.webp" alt="SCNU Academic overview: app launch screen and tools for timetables, grades, exams, and course selection" width="1600" height="900" fetchpriority="high" />
-            <span class="expand"><svg class="icon"><use href="#expand-icon" /></svg>View full image</span>
-          </button>
-          <figcaption><span>01 / 05</span>Everyday academic tools in one app. Screenshots show the app in Chinese.</figcaption>
+          <p class="note" aria-live="polite">Find today’s column under the highlighted date.</p>
+        </div>
+        <figure id="schedule-figure">
+          <a class="screen" data-view href="assets/screens/schedule.webp" aria-label="Enlarge · Week view"><img src="assets/screens/schedule.webp" alt="Week view" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="Previous image">←</button><span>1 / 3</span><button class="next" aria-label="Next image">→</button></figcaption>
         </figure>
-
-        <section id="why" class="section">
-          <div class="section-label">01 — WHY WE MADE IT</div>
-          <h2>Everyday academic tasks.<br />Easier on your phone.</h2>
-          <p>Check your classroom before a lecture. Look up a grade when results arrive. Browse course details before registration. Small, everyday tasks deserve a more convenient home.</p>
-          <p>SCNU Academic (<span lang="zh-CN">华师教务</span>) is an unofficial Android companion for students at South China Normal University (SCNU). It brings timetables, grades, exam schedules, announcements, and course selection into a clearer, mobile-friendly interface.</p>
-          <p>Built with Kotlin, Jetpack Compose, and Material 3, it focuses on the academic tasks you actually need on campus.</p>
-          <div class="inline-note"><svg class="icon"><use href="#book-icon" /></svg><span>A convenient companion. Always confirm important details with the university's official academic system.</span></div>
-        </section>
-
-        <section id="features" class="section">
-          <div class="section-label">02 — TIMETABLE</div>
-          <h2>What's next?<br />One glance is enough.</h2>
-          <p>See your courses by week, with the current week selected automatically. Switch between weeks and open a class to check its teacher, location, periods, campus, credits, and teaching weeks.</p>
-          <ul class="feature-list">
-            <li><strong>Make it fit your term.</strong> Adjust the semester start date, total weeks, class times, and semester detection settings.</li>
-            <li><strong>A timetable in your colors.</strong> Switch between multiple built-in course color palettes to make your weekly schedule feel more personal.</li>
-            <li><strong>Take a copy with you.</strong> Export the current semester's timetable as a PDF and check the university calendar in the app.</li>
-          </ul>
-          <a class="text-link" href="#schedule-figure">See the timetable <span aria-hidden="true">↓</span></a>
-        </section>
-        <figure id="schedule-figure" class="figure">
-          <button class="image-button" type="button" data-image="assets/overview.webp" aria-label="Enlarge the profile, timetable, and color palette screenshots">
-            <img src="assets/overview.webp" alt="SCNU Academic screenshots: profile, weekly timetable, and course color palettes" width="1600" height="900" loading="lazy" decoding="async" />
-            <span class="expand"><svg class="icon"><use href="#expand-icon" /></svg>View full image</span>
-          </button>
-          <figcaption><span>02 / 05</span>Start with the timetable you check every day. Keep your week in view.</figcaption>
-        </figure>
-
-        <section id="grades" class="section">
-          <div class="section-label">03 — GRADES &amp; EXAMS</div>
-          <h2>More than a final score.<br />See the details.</h2>
-          <p>Browse past grades by semester. Open a result to see coursework marks, final-exam marks, the overall grade, and the weight of each component.</p>
-          <div class="feature-pair">
-            <div><h3>Your results, broken down</h3><p>View published results and second-category course grades, and export your grades as a spreadsheet. When you need official documents, apply for electronic transcripts and certificates, then preview and download the PDFs.</p></div>
-            <div><h3>Know your exam arrangements</h3><p>Check exam information for the current or a past semester, including time, room, seat number, and campus. Export the schedule as a spreadsheet for reference.</p></div>
+      </section>
+      <section class="chapter feature" id="campus" aria-labelledby="title-campus">
+        <div class="copy">
+          <div class="number">03 ── Campus life</div>
+          <h2 id="title-campus">What’s due today?</h2>
+          <p>Check your Moodle deadlines and catch up on university notices between classes.</p>
+          <div class="choices" aria-label="Campus life">
+              <a href="assets/screens/tasks.webp" data-note="Browse assignments, quizzes and discussions. Check Moodle for the full list and submission status.">Moodle</a>
+              <a href="assets/screens/notices.webp" data-note="Browse announcements by date and open attachments.">Notices</a>
+              <a href="assets/screens/files.webp" data-note="Find university forms and guides, then download the files you need.">Files</a>
+              <a href="assets/screens/calendar.webp" data-note="Look up teaching weeks, holidays and exam periods for each term.">Calendar</a>
+              <a href="assets/screens/evaluation.webp" data-note="Rate a course, add comments and save a draft before submitting.">Evaluations</a>
           </div>
-        </section>
-        <figure class="figure">
-          <button class="image-button" type="button" data-image="assets/grades-exams.webp" aria-label="Enlarge the grades, certificates, and exam screenshots">
-            <img src="assets/grades-exams.webp" alt="SCNU Academic screenshots: grade lists, grade breakdowns, electronic certificates, exam schedules, and exam details" width="1600" height="900" loading="lazy" decoding="async" />
-            <span class="expand"><svg class="icon"><use href="#expand-icon" /></svg>View full image</span>
-          </button>
-          <figcaption><span>03 / 05</span>From grade components to exam seats, the information you need stays together.</figcaption>
+          <p class="note" aria-live="polite">Browse assignments, quizzes and discussions. Check Moodle for the full list and submission status.</p>
+        </div>
+        <figure>
+          <a class="screen" data-view href="assets/screens/tasks.webp" aria-label="Enlarge · Moodle"><img src="assets/screens/tasks.webp" alt="Moodle" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="Previous image">←</button><span>1 / 5</span><button class="next" aria-label="Next image">→</button></figcaption>
         </figure>
-
-        <section id="academic" class="section">
-          <div class="section-label">04 — COURSES &amp; PROGRESS</div>
-          <h2>Choose this term's courses.<br />See the bigger picture.</h2>
-          <p>During registration, browse available courses by category, check details and capacity, submit a selection request, and confirm it in your selected-course list.</p>
-          <ul class="feature-list">
-            <li><strong>Save courses for later.</strong> Copy course information into your favorites. The same copy-and-paste format lets you share your saved courses across devices.</li>
-            <li><strong>Explore your degree plan.</strong> View an academic overview, credit progress, and your curriculum. Expand each module and load its course list when needed.</li>
-            <li><strong>Passed, in progress, or still to take.</strong> Check course status, grades, grade points, and credits, including failed and substituted courses.</li>
-            <li><strong>Check filtered-out selections.</strong> Look up courses removed during selection, including the class, teacher, meeting times, and location.</li>
-          </ul>
-        </section>
-        <figure class="figure">
-          <button class="image-button" type="button" data-image="assets/academic.webp" aria-label="Enlarge the degree plan and course selection screenshots">
-            <img src="assets/academic.webp" alt="SCNU Academic screenshots: academic overview, degree plan, course selection, general electives, and selected courses" width="1600" height="900" loading="lazy" decoding="async" />
-            <span class="expand"><svg class="icon"><use href="#expand-icon" /></svg>View full image</span>
-          </button>
-          <figcaption><span>04 / 05</span>Choose your next courses and understand your progress toward completing your studies.</figcaption>
-        </figure>
-
-        <section id="campus" class="section">
-          <div class="section-label">05 — CAMPUS ESSENTIALS</div>
-          <h2>Beyond your timetable.<br />The details of campus life.</h2>
-          <p>Read academic announcements, shared documents, and internal messages in one place. Messages are organized as unread or read, and some notices and documents include downloadable attachments.</p>
-          <div class="feature-pair">
-            <div><h3>Everyday tasks, together</h3><p>Check the calendar, manage your profile, and complete course evaluations. Add comments, save a draft, submit your evaluation, and review submissions.</p></div>
-            <div><h3>An AI assistant when needed</h3><p>Multiple conversations, streaming replies, Markdown, and mathematical notation are supported. The assistant is separate from academic workflows and is shown only with developer authorization.</p></div>
+      </section>
+      <section class="chapter feature" id="grades" aria-labelledby="title-grades">
+        <div class="copy">
+          <div class="number">04 ── Grades</div>
+          <h2 id="title-grades">How did I get that grade?</h2>
+          <p>Filter grades by term, check your credits and GPA, or export a spreadsheet for your records.</p>
+          <div class="choices" aria-label="Grades">
+              <a href="assets/screens/grades.webp" data-note="Sort by credits or score. Tap the first course in the image to see its breakdown.">Grades</a>
+              <a href="assets/screens/grade-detail.webp" data-note="See the weight of coursework, lab work and the final exam when available.">Breakdown</a>
+              <a href="assets/screens/certificate.webp" data-note="Request a transcript or certificate and preview the PDF before downloading. The example is a mock document.">Certificates</a>
           </div>
-        </section>
-        <figure class="figure">
-          <button class="image-button" type="button" data-image="assets/campus.webp" aria-label="Enlarge the announcements, files, messages, calendar, and AI assistant screenshots">
-            <img src="assets/campus.webp" alt="SCNU Academic screenshots: announcements, documents, messages, university calendar, and AI assistant" width="1600" height="900" loading="lazy" decoding="async" />
-            <span class="expand"><svg class="icon"><use href="#expand-icon" /></svg>View full image</span>
-          </button>
-          <figcaption><span>05 / 05</span>Bring scattered academic information into your everyday campus routine.</figcaption>
+          <p class="note" aria-live="polite">Sort by credits or score. Tap the first course in the image to see its breakdown.</p>
+        </div>
+        <figure>
+          <a class="screen" data-view href="assets/screens/grades.webp" aria-label="Enlarge · Grades"><img src="assets/screens/grades.webp" alt="Grades" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="Previous image">←</button><span>1 / 3</span><button class="next" aria-label="Next image">→</button></figcaption>
         </figure>
-
-        <section id="principles" class="section">
-          <div class="section-label">06 — BEFORE YOU START</div>
-          <h2>A little more convenience.<br />A few important notes.</h2>
-          <p><strong>This is an unofficial tool.</strong> It does not act as an official university service. Use it for learning and convenience only, with legitimate access to the university's academic system, and follow university rules.</p>
-          <p>Timetables, grades, and exam information come from the university's academic system. Cached data may be out of date; refresh or sign in again for the latest information. Always confirm exams, course registration, and other important matters through official university sources.</p>
-          <p>The app includes eligibility verification and device-identifier-related functionality. Features can vary by version or authorization status. Read the repository documentation before use and sign in only on trusted devices.</p>
-          <a class="text-link" href="https://github.com/AlgoZZi/ScnuJwxt-APK#隐私与数据说明" target="_blank" rel="noopener noreferrer">Read the full project and privacy notes <svg class="icon"><use href="#arrow" /></svg></a>
-        </section>
-
-        <section id="download" class="section download-section">
-          <div class="section-label">07 — DOWNLOAD</div>
-          <img class="download-app-icon" src="assets/app-icon.png" width="72" height="72" alt="SCNU Academic app icon" loading="lazy" />
-          <h2>Next time you check,<br />try it on your phone.</h2>
-          <p>Made for students at South China Normal University.<br />Android APK only. Requires Android 7.0 or later.</p>
-          <div class="actions">
-            <a class="button primary" href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#download-icon" /></svg>Get the APK<svg class="icon"><use href="#arrow" /></svg></a>
-            <a class="text-link" href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases" target="_blank" rel="noopener noreferrer">Previous versions <span aria-hidden="true">↗</span></a>
+      </section>
+      <section class="chapter feature" id="exams" aria-labelledby="title-exams">
+        <div class="copy">
+          <div class="number">05 ── Exams</div>
+          <h2 id="title-exams">How long until the exam?</h2>
+          <p>Sort exams by date or focus on upcoming ones. Confirm final times and rooms with the university.</p>
+          <div class="choices" aria-label="Exams">
+              <a href="assets/screens/exams.webp" data-note="See what’s coming up today, tomorrow and beyond. Export your schedule as a spreadsheet.">Countdown</a>
+              <a href="assets/screens/exam-detail.webp" data-note="Open an exam to check its time, room, campus and type.">Exam details</a>
           </div>
-          <p class="download-note">On the release page, expand Assets and download the .apk file.</p>
-        </section>
-
-        <section id="faq" class="section faq">
-          <div class="section-label">08 — QUESTIONS &amp; ANSWERS</div>
-          <h2>A few things you might ask.</h2>
-          <details><summary>Is this an official university app?</summary><div><p>No. This is an unofficial academic companion for SCNU students, separate from any official university client. Refer to the official academic system and university announcements for all important matters.</p></div></details>
-          <details><summary>Can I install it on an iPhone or computer?</summary><div><p>Currently, only an Android APK is available, requiring Android 7.0 or later. There is no iOS or desktop version. This website introduces the app and links to its downloads; it cannot retrieve your academic records.</p></div></details>
-          <details><summary>How do I install the downloaded app?</summary><div><p>Download the release's .apk file from GitHub Releases and open it on your Android phone. If prompted, allow your browser or file manager to install unknown apps. Check that the installer comes from the AlgoZZi/ScnuJwxt-APK repository.</p></div></details>
-          <details><summary>Why are some features missing?</summary><div><p>Availability depends on the app version, the university's service windows, and authorization status. The AI assistant requires developer authorization, and course selection is available only during the university's registration periods.</p></div></details>
-          <details><summary>What if my data is out of date or something goes wrong?</summary><div><p>Try refreshing or signing in again, then check your account and network connection. If the issue continues, send feedback through the app's Profile → Feedback entry (<span lang="zh-CN">我的 → 反馈</span>).</p></div></details>
-          <details><summary>Is the app's source code on GitHub?</summary><div><p>The repository currently provides project documentation and APK releases, not the app's source code. Download the installer from Releases or read the README for full feature and usage information.</p></div></details>
-        </section>
-
-        <footer class="footer">
-          <a class="footer-brand" href="#main">SCNU Academic<span>Your everyday campus companion.</span></a>
-          <p>An unofficial academic companion · Made for SCNU students</p>
-          <div><a href="https://github.com/AlgoZZi/ScnuJwxt-APK" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="#main">Back to top ↑</a></div>
-        </footer>
-      </main>
-    </div>
-
-    <dialog class="lightbox" aria-label="Screenshot preview">
-      <div class="lightbox-toolbar"><span id="image-caption">Image preview</span><button type="button" class="close-lightbox" aria-label="Close image preview"><svg class="icon"><use href="#close-icon" /></svg></button></div>
-      <img class="lightbox-image" alt="" />
-      <p>Click outside the preview or press Esc to close</p>
+          <p class="note" aria-live="polite">See what’s coming up today, tomorrow and beyond. Export your schedule as a spreadsheet.</p>
+        </div>
+        <figure>
+          <a class="screen" data-view href="assets/screens/exams.webp" aria-label="Enlarge · Countdown"><img src="assets/screens/exams.webp" alt="Countdown" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="Previous image">←</button><span>1 / 2</span><button class="next" aria-label="Next image">→</button></figcaption>
+        </figure>
+      </section>
+      <section class="chapter feature" id="academic" aria-labelledby="title-academic">
+        <div class="copy">
+          <div class="number">06 ── Courses</div>
+          <h2 id="title-academic">Plan your next term.</h2>
+          <p>Check your degree requirements before choosing electives. When registration opens, filter classes and save your favorites.</p>
+          <div class="choices" aria-label="Courses">
+              <a href="assets/screens/courses.webp" data-note="See the registration window and your credits. Check your enrolled courses after submitting.">Registration</a>
+              <a href="assets/screens/course-detail.webp" data-note="Compare instructors, class times, rooms and capacity.">Class details</a>
+              <a href="assets/screens/progress.webp" data-note="Expand curriculum groups to check earned credits and remaining courses. This illustration follows the app layout.">Degree progress</a>
+          </div>
+          <p class="note" aria-live="polite">See the registration window and your credits. Check your enrolled courses after submitting.</p>
+        </div>
+        <figure>
+          <a class="screen" data-view href="assets/screens/courses.webp" aria-label="Enlarge · Registration"><img src="assets/screens/courses.webp" alt="Registration" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="Previous image">←</button><span>1 / 3</span><button class="next" aria-label="Next image">→</button></figcaption>
+        </figure>
+      </section>
+      <section class="chapter feature" id="themes" aria-labelledby="title-themes">
+        <div class="copy">
+          <div class="number">07 ── Appearance</div>
+          <h2 id="title-themes">Make it your own.</h2>
+          <p>Use a light or dark theme or follow the system. Choose a palette that helps you recognize each class.</p>
+          <div class="choices" aria-label="Appearance">
+              <a href="assets/screens/schedule.webp" data-note="See color-coded classes on a light background.">Light</a>
+              <a href="assets/screens/dark.webp" data-note="Muted cards and colored edges distinguish classes in the dark.">Dark</a>
+              <a href="assets/screens/colors.webp" data-note="Tap the palette in the top left of the timetable to choose your colors.">Palettes</a>
+          </div>
+          <p class="note" aria-live="polite">See color-coded classes on a light background.</p>
+        </div>
+        <figure>
+          <a class="screen" data-view href="assets/screens/schedule.webp" aria-label="Enlarge · Light"><img src="assets/screens/schedule.webp" alt="Light" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="Previous image">←</button><span>1 / 3</span><button class="next" aria-label="Next image">→</button></figcaption>
+        </figure>
+      </section>
+      <section class="chapter feature" id="profile" aria-labelledby="title-profile">
+        <div class="copy">
+          <div class="number">08 ── Profile</div>
+          <h2 id="title-profile">Send feedback in the app.</h2>
+          <p>SCNU Academic is independently maintained. If something goes wrong or you have a suggestion, use Profile → Feedback.</p>
+          <div class="choices" aria-label="Profile">
+              <a href="assets/screens/profile.webp" data-note="Manage your account and avatar, customize widgets and set class reminders.">Profile</a>
+              <a href="assets/screens/feedback.webp" data-note="Share steps and redacted screenshots, track progress and reply in the same thread.">Feedback</a>
+          </div>
+          <p class="note" aria-live="polite">Manage your account and avatar, customize widgets and set class reminders.</p>
+        </div>
+        <figure>
+          <a class="screen" data-view href="assets/screens/profile.webp" aria-label="Enlarge · Profile"><img src="assets/screens/profile.webp" alt="Profile" width="1440" height="3200" decoding="async" loading=lazy></a>
+          <figcaption><button class="prev" aria-label="Previous image">←</button><span>1 / 2</span><button class="next" aria-label="Next image">→</button></figcaption>
+        </figure>
+      </section>
+      <section class="chapter prose" id="principles">
+        <div class="number">09 ── Privacy</div>
+        <h2>Where does your data go?</h2>
+        <dl>
+          <dt>Accounts and local data</dt><dd>Saved credentials, sessions, cached timetables, avatars and chat history are stored on this device. Save credentials only on a device you trust.</dd>
+          <dt>University systems</dt><dd>Sign-in, timetables, grades, exams, registration and certificates connect directly to university systems. Moodle authenticates separately using saved credentials when tasks need to refresh.</dd>
+          <dt>Updates, feedback and AI</dt><dd>Supporting services handle updates, announcements, device identifiers and feedback you submit. AI conversations send messages and context to a chat service. Never send passwords, verification codes or sensitive files.</dd>
+        </dl>
+        <p>This app is unofficial. Verify grades, exams, course registration and assignment submissions with the university.</p>
+        <a class="text-link" href="https://github.com/AlgoZZi/ScnuJwxt-APK/blob/main/README_EN.md#privacy--disclaimer">Full privacy notes ↗</a>
+      </section>
+      <section class="chapter prose" id="download">
+        <div class="number">10 ── Download &amp; help</div>
+        <div class="download-card">
+          <div>
+            <img src="assets/app-icon-rounded.png" width="58" height="58" alt="" loading="lazy">
+            <h2>SCNU Academic <span data-version>v3.5</span></h2>
+            <p class="meta">Android 7.0+ · <span data-size>22.2 MiB</span> · <time>2026-12-14</time></p>
+            <div class="actions"><a class="button primary" data-apk href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest"><svg class="icon" aria-hidden="true"><use href="#android-icon"/></svg>Get the APK<svg class="icon" aria-hidden="true"><use href="#download-icon"/></svg></a><a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases" class="text-link">All versions ↗</a></div>
+          </div>
+          <div class="qr"><img width="154" height="154" src="assets/download-qr.png" loading="lazy" alt="QR code for this page">Scan with your phone</div>
+        </div>
+        <p class="hint">Downloads use GitHub Releases. If the release page opens, choose the .apk file under Assets. In WeChat or QQ, open this page in your browser.</p>
+        <div class="links"><a data-release href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">GitHub Releases ↗</a><a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">Release notes ↗</a><a href="#faq">Installation ↓</a></div>
+        <details class="checksum"><summary><span data-version>v3.5</span> · Verify APK (SHA-256)</summary><code></code><p>For the version shown above only. Do not install a file whose checksum differs.</p></details>
+        <div id="faq"><h2>Frequently asked questions</h2>
+          <details><summary>Is this an official app?</summary><p>This independent app is for South China Normal University students. Use your own account and follow university rules. Check official systems for authoritative information.</p></details>
+          <details><summary>Can I install it on iPhone or desktop?</summary><p>Only Android 7.0 and later are supported. On a computer, scan the QR code with your Android phone.</p></details>
+          <details><summary>How do I install the APK?</summary><p>APK is the Android installer format. Choose the .apk file from this project’s GitHub Releases, open it and follow Android’s prompts. Skip the source archives.</p></details>
+          <details><summary>What if the download won’t start?</summary><p>In WeChat or QQ, use the menu to open this page in your browser. If GitHub is unavailable, try another connection later. Avoid unverified mirrors.</p></details>
+          <details><summary>Where does my password go?</summary><p>Credentials are used to authenticate with university systems. If saved locally, they may also be used to refresh Moodle. Keep passwords out of feedback and chat.</p></details>
+          <details><summary>Why is my timetable out of date?</summary><p>Check the term, start date and campus hours. Pull to refresh online and sign in again if needed. Offline schedules show the last saved data.</p></details>
+          <details><summary>Why is a Moodle assignment missing?</summary><p>The list only shows activities returned by Moodle. Switch to All and refresh. Check the course page for deadlines and submission records.</p></details>
+          <details><summary>How do I update?</summary><p>Check for updates in Profile → About or install a newer APK from this page over your current version.</p></details>
+          <details><summary>How can I report a problem?</summary><p>Open Profile → Feedback. Include the app version and the steps that led to the problem. Remove personal details from screenshots.</p></details>
+        </div>
+      </section>
+    </main>
+    <footer><strong>SCNU Academic</strong><a href="https://github.com/AlgoZZi/ScnuJwxt-APK">GitHub ↗</a><a href="#top">Back to top ↑</a></footer>
+    <dialog class="lightbox" aria-label="Preview">
+      <div class="tools"><span class="caption"></span>
+        <button class="zoom" aria-label="Toggle zoom">2×</button>
+        <button class="close" aria-label="Close preview"><svg class="icon" aria-hidden="true"><use href="#close-icon"/></svg></button>
+      </div>
+      <div class="viewport"><img alt="" draggable="false"></div>
+      <div class="step"><button class="prev" aria-label="Previous image">←</button><span></span><button class="next" aria-label="Next image">→</button></div>
     </dialog>
   </body>
 </html>
