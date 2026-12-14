@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases/latest">
-    <img src="https://img.shields.io/badge/Version-v3.4-2563EB?style=flat-square" alt="Version v3.4">
+    <img src="https://img.shields.io/badge/Version-v3.5-2563EB?style=flat-square" alt="Version v3.5">
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-0EA5E9?style=flat-square" alt="Android 7.0+">
   <img src="https://img.shields.io/badge/SCNU-Unofficial-64748B?style=flat-square" alt="SCNU Unofficial">
@@ -23,7 +23,7 @@
 
 <p>
   <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">
-    <img src="https://img.shields.io/badge/GitHub%20Releases-Download%20v3.4%20APK-2563EB?style=for-the-badge" alt="Download v3.4 APK">
+    <img src="https://img.shields.io/badge/GitHub%20Releases-Download%20v3.5%20APK-2563EB?style=for-the-badge" alt="Download v3.5 APK">
   </a>
 </p>
 
@@ -78,20 +78,20 @@
   <tr>
     <td width="50%" valign="top">
       <strong>📅 Weekly Schedule &amp; Calendar</strong><br>
-      Opens straight to the current week with smooth horizontal swiping. Customize color palettes, semester start dates, and campus bell schedules, or export your timetable as a PDF.
+      Opens straight to the current week with smooth horizontal swiping; local-cache-first loading with auto-sync on term switch, customizable color palettes, semester start dates, bell schedules, and PDF export.
     </td>
     <td width="50%" valign="top">
-      <strong>📱 Widgets &amp; Class Reminders</strong> <code>v3.4 NEW</code><br>
+      <strong>📱 Widgets &amp; Class Reminders</strong><br>
       Includes 2×2, 2×4, and 4×4 schedule widgets with custom backgrounds, blur, opacity, and light/dark modes, plus automatic reminders 1–180 minutes before class.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>🌙 Dark Theme &amp; Adaptive Timetable</strong> <code>v3.4 NEW</code><br>
-      Switch between Light, Solarized Light, Dark, and Follow System—paired with an ink-wash dark splash cover and muted dark schedule cards.
+      <strong>🎨 Themes, Splash Covers &amp; Local Avatar</strong> <code>v3.5 NEW</code><br>
+      Switch between Clear Sky Blue, Solarized Light, Dark, and Follow System with matching calligraphic splash covers and dark timetable cards; tap your avatar to crop and customize locally per student ID.
     </td>
     <td width="50%" valign="top">
-      <strong>🎯 Course Search, Filters &amp; Grab Tools</strong> <code>v3.4 NEW</code><br>
+      <strong>🎯 Course Search, Filters &amp; Grab Tools</strong><br>
       Server-side keyword search and multi-criteria filtering during enrollment windows, optional double-confirmation protection, and filtered-out course details afterward.
     </td>
   </tr>
@@ -125,6 +125,7 @@
 
 **1. Class Schedule**
 - Weekly timetable that jumps straight to the current week and supports swipe navigation
+- Local-cache-first display (supports offline viewing, auto-sync when switching terms, and isolated temporary term previews)
 - Tap any course to inspect instructor, classroom, periods, campus, credits, and more
 - Customize semester start date, total weeks, class period times, and card color palettes (automatically adapts to muted dark cards with accent bars in dark mode)
 - Export your schedule to PDF and browse the official academic calendar
@@ -190,9 +191,9 @@
 - Pre-class reminder notifications with 5 / 10 / 15 / 30 min presets or custom lead times (1–180 min)
 
 **13. Profile (My)**
-- View your name, student ID, college, major, and class, and manage saved credentials and sessions
-- Switch between **Light**, **Solarized Light**, and **Dark** themes with **Follow System** support and an ink-wash dark splash cover
-- Quick access to announcements, categorized help, feedback, device ID, cache clearing, and version details
+- View your name, student ID, college, major, and class, and tap your avatar to customize it (pick from gallery, crop freely, view full screen, or reset to default; stored locally per student ID and never uploaded)
+- Manage saved credentials and sessions, and switch between **Clear Sky Blue**, **Solarized Light**, and **Dark** themes with **Follow System** support and matching calligraphic splash covers
+- Quick access to announcements (with offline cache preservation), categorized help, feedback, SHA-256 verified in-app updates over HTTPS, cache clearing, and about
 
 ---
 
@@ -206,7 +207,7 @@ The bottom navigation bar provides **5 primary tabs**, with secondary tools orga
 | **Grades** | Semester grades, score details, table export | Second-type course grades, electronic certificates |
 | **Exams** | Exam timetable, seat numbers, countdowns, export | — |
 | **Courses** | Course catalog, search &amp; filters, enrollment view | Preferences, favorite courses, scheduled enrollment, instructions |
-| **Profile (My)** | Student profile &amp; login status | Announcements, help, feedback, AI assistant, themes (Dark / Follow System), widgets &amp; reminders, device ID, cache, about |
+| **Profile (My)** | Student profile, custom local avatar &amp; login status | Announcements, help, feedback, AI assistant, themes (Clear Sky Blue / Solarized Light / Dark &amp; Follow System), widgets &amp; reminders, cache, about |
 
 > [!TIP]
 > **Full-screen image viewer**: Images in the academic calendar, announcements, feedback, and certificates support double-tap or pinch-to-zoom; tap the image or dark backdrop to dismiss.
@@ -235,8 +236,8 @@ The bottom navigation bar provides **5 primary tabs**, with secondary tools orga
 
 | Area | Policy |
 | :--- | :--- |
-| **Local Storage** | Credentials and sessions saved in Personal Account stay locally on your device for official SCNU authentication and access to the academic system and Liru Cloud. Save credentials only on devices you trust. |
-| **Minimal Collection** | Only essential device identifiers are collected for beta/release eligibility checks and feedback tracking—never for any other purpose. |
+| **Local Storage** | Credentials and sessions saved in Personal Account, custom avatars (isolated per student ID), AI chat history, and local schedule caches stay strictly on your device and are never uploaded to the developer's server. Save credentials only on devices you trust. |
+| **Direct Connection &amp; Companion Scope** | All core academic features—sign-in, schedules, grades, exams, course enrollment, certificates, and Liru Cloud—**communicate directly between your phone and SCNU's official systems without passing through any third-party server**. The companion service uses HTTPS / WSS encryption solely for delivering SHA-256 verified app updates, announcements, feedback, and anti-abuse tokens—never collecting passwords, schedules, or grades. |
 | **Official Data Sources** | Schedules, grades, and exam data come from SCNU's official academic system; task lists come from Liru Cloud. Local caches may lag behind live updates—refresh or re-authenticate when needed. |
 
 > [!IMPORTANT]
@@ -248,7 +249,7 @@ The bottom navigation bar provides **5 primary tabs**, with secondary tools orga
 
 | App Name | Current Version | Planned Maintenance | Feedback Channel |
 | :--- | :---: | :---: | :--- |
-| **SCNU Academic Assistant** | **`v3.4`** | Tentatively 1 year | In-app **Profile (My) → Feedback** |
+| **SCNU Academic Assistant** | **`v3.5`** | Tentatively 1 year | In-app **Profile (My) → Feedback** |
 
 <sub>Confirm your installed version via the in-app <strong>About</strong> screen or GitHub <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">Releases</a>. Each release note lists version number, highlights, bug fixes, known limitations, release date, and APK filename.</sub>
 
