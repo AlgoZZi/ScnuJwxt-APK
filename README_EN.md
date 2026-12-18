@@ -186,7 +186,7 @@ University system upgrades, API changes, network issues, data delays or user err
 
 | App Name | Current Version | Planned Maintenance | Feedback Channel |
 | :--- | :---: | :---: | :--- |
-| **SCNU Academic** | **`v3.5`** | Tentatively 1 year | In-app **Profile (My) → Feedback** |
+| **SCNU Academic** | **`v3.6`** | Tentatively 1 year | In-app **Profile (My) → Feedback** |
 
 <sub>Confirm your installed version via the in-app <strong>About</strong> screen or GitHub <a href="https://github.com/AlgoZZi/ScnuJwxt-APK/releases">Releases</a>. Each release note lists version number, highlights, bug fixes, known limitations, release date, and APK filename.</sub>
 
